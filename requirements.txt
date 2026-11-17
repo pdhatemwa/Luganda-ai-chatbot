@@ -1,0 +1,5 @@
+# Dataset inspection on Python 3.12 with NumPy 1.x compatibility.
+numpy>=1.26.4,<2
+pyarrow==21.0.0
+datasets==4.4.1
+huggingface_hub>=0.25.0,<1

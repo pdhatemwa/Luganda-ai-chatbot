@@ -1,8 +1,0 @@
-.venv/
-.build/
-__pycache__/
-models/*
-adapters/*
-!models/.gitkeep
-!adapters/.gitkeep
-artifacts/
