@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeus · Local chat</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui;color:light-dark(#192033,#eee);background:light-dark(#faf9fd,#16141b)}
+body{max-width:740px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between}h1{font-size:24px}p{line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}article{margin:24px 0}article.user{margin-left:20%;padding:8px 16px;border-radius:18px;background:light-dark(#ede7f7,#322543)}textarea{box-sizing:border-box;width:100%;padding:16px;font:inherit;border:1px solid #857496;border-radius:16px;background:transparent;color:inherit}button{font:inherit;padding:10px 18px;border-radius:24px;border:1px solid #8f6dc0;background:transparent;color:inherit;cursor:pointer}button:disabled{opacity:.5}button:focus-visible,textarea:focus-visible{outline:2px solid #915aff;outline-offset:3px}.actions{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}#status{font-size:14px;min-height:20px}
+</style>
+<header><h1>Zeus</h1><button id="clear">New conversation</button></header>
+<main id="turns" aria-live="polite" aria-relevant="additions text"></main>
+<form id="chat"><label for="question">What would you like to know?</label><textarea id="question" rows="3" maxlength="1000" required></textarea><div class="actions"><button id="stop" type="button" disabled>Stop</button><button id="send">Ask Zeus</button></div></form>
+<p id="status" role="status"></p>
+<script>
+const turns=document.querySelector('#turns'),question=document.querySelector('#question'),status=document.querySelector('#status'),stop=document.querySelector('#stop'),send=document.querySelector('#send');
+let history=[],active;
+function add(role,text){const article=document.createElement('article');article.className=role;const p=document.createElement('p');p.textContent=text;article.append(p);turns.append(article);return p}
+function reset(){active?.abort();active=null;history=[];turns.replaceChildren();status.textContent='';stop.disabled=true;send.disabled=false;question.disabled=false;question.value='';question.focus()}
+document.querySelector('#clear').onclick=reset;
+stop.onclick=()=>{active?.abort();status.textContent='Response stopped.'};
+document.querySelector('#chat').onsubmit=async e=>{e.preventDefault();if(active)return;const text=question.value.trim();if(!text)return;const controller=new AbortController();active=controller;const context=history.slice(-6);add('user',text);const output=add('assistant','');question.value='';question.disabled=true;stop.disabled=false;send.disabled=true;status.textContent='Thinking…';let complete=false;
+try{const response=await fetch('/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify({model:'zeus-local',messages:[...context,{role:'user',content:text}],stream:true,max_tokens:384})});if(!response.ok)throw Error('Request failed or context is full. Try a new conversation.');const reader=response.body.getReader(),decoder=new TextDecoder();let buffer='';while(true){const {done,value}=await reader.read();buffer+=decoder.decode(value,{stream:!done});let end;while((end=buffer.indexOf('\n'))>=0){const line=buffer.slice(0,end).trim();buffer=buffer.slice(end+1);if(!line.startsWith('data: '))continue;if(line==='data: [DONE]'){complete=true;continue}const chunk=JSON.parse(line.slice(6));output.textContent+=chunk.choices?.[0]?.delta?.content??''}if(done)break}if(complete){history=[...context,{role:'user',content:text},{role:'assistant',content:output.textContent}];status.textContent=''}else status.textContent='The response was interrupted.'}
+catch(error){if(!controller.signal.aborted)status.textContent=error.message}
+finally{if(active===controller){active=null;question.disabled=false;stop.disabled=true;send.disabled=false;question.focus()}}};
+</script></html>

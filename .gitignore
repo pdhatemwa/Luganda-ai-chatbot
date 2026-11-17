@@ -1,0 +1,39 @@
+# Local environments, builds, and Python caches
+.venv/
+venv/
+env/
+.build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+.netrc
+.aws/
+.huggingface/
+.cache/
+*.pem
+*.key
+.DS_Store
+
+# Downloaded datasets, audio, weights, and generated training output
+datasets/
+downloads/
+checkpoints/
+outputs/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.arrow
+*.parquet
+*.wav
+*.mp3
+*.flac
+*.tar.gz
