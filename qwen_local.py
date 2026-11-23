@@ -13,10 +13,19 @@ os.environ.setdefault("HF_HOME", str(ROOT / ".cache" / "huggingface"))
 os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
 BASE = "Qwen/Qwen2.5-1.5B-Instruct"
 SEED = 574
+LANGUAGE_SYSTEM = "You are a helpful assistant. Respond in clear Luganda."
 
 
-def read_rows(path):
+def local_base():
+    """Use a complete Transformers checkpoint in the project root when present."""
+    required = (ROOT / "config.json", ROOT / "model.safetensors", ROOT / "tokenizer.json")
+    return ROOT if all(path.is_file() for path in required) else None
+
+
+def read_rows(path, direction=None):
     items = [json.loads(s) for s in Path(path).read_text(encoding="utf-8").splitlines() if s.strip()]
+    if direction is not None:
+        items = [item for item in items if item.get("direction") == direction]
     if not items:
         raise ValueError(f"Empty JSONL file: {path}")
     groups = set()
@@ -25,8 +34,10 @@ def read_rows(path):
         if not item.get("group") or item["group"] in groups:
             raise ValueError("Each example needs a unique group ID within its split")
         groups.add(item["group"])
-        if [m.get("role") for m in messages] != ["system", "user", "assistant"]:
-            raise ValueError("Each row needs system/user/assistant messages")
+        roles = [m.get("role") for m in messages]
+        if (len(roles) < 3 or roles[0] != "system" or len(roles) % 2 != 1
+                or roles[1:] != ["user", "assistant"] * ((len(roles) - 1) // 2)):
+            raise ValueError("Each row needs a system message and alternating user/assistant turns")
         if any(not m.get("content", "").strip() for m in messages):
             raise ValueError("Message content cannot be empty")
     return items
@@ -51,6 +62,9 @@ def runtime(args):
 
 def revision():
     from huggingface_hub import model_info
+    local = local_base()
+    if local:
+        return "local-" + digest(local / "model.safetensors")[:16]
     path = ROOT / "outputs" / "qwen-base-revision.json"
     if path.exists():
         return json.loads(path.read_text())["revision"]
@@ -62,24 +76,32 @@ def revision():
 
 def download():
     from huggingface_hub import snapshot_download
+    if local_base():
+        print(f"Using local Transformers checkpoint: {ROOT}")
+        return
     rev = revision()
     path = snapshot_download(BASE, revision=rev, token=False, max_workers=2,
         allow_patterns=["*.json", "*.safetensors", "*.model", "*.txt", "*.tiktoken"])
     print(f"Downloaded pinned base revision {rev}: {path}")
 
 
-def load(adapter=None):
+def load(adapter=None, trainable=False):
     import torch
     from peft import PeftModel
     from transformers import AutoModelForCausalLM, AutoTokenizer
     rev = revision()
     print(f"Loading {BASE} revision {rev} on CPU...", flush=True)
-    tokenizer = AutoTokenizer.from_pretrained(BASE, revision=rev, token=False)
-    model = AutoModelForCausalLM.from_pretrained(BASE, revision=rev,
+    source = str(local_base() or BASE)
+    tokenizer = AutoTokenizer.from_pretrained(source, revision=None if local_base() else rev,
+        local_files_only=bool(local_base()), token=False)
+    model = AutoModelForCausalLM.from_pretrained(source, revision=None if local_base() else rev,
         torch_dtype=torch.float32, use_safetensors=True, low_cpu_mem_usage=True,
-        token=False)
+        token=False if not local_base() else None, local_files_only=bool(local_base()))
     if adapter:
-        model = PeftModel.from_pretrained(model, adapter)
+        manifest = Path(adapter) / "run.json"
+        if manifest.exists() and json.loads(manifest.read_text())["base_revision"] != rev:
+            raise ValueError("Adapter base revision does not match the loaded model")
+        model = PeftModel.from_pretrained(model, adapter, is_trainable=trainable)
     return tokenizer, model, rev
 
 
@@ -90,8 +112,33 @@ def answer(tokenizer, model, messages, max_new_tokens):
     model.eval()
     with torch.inference_mode():
         output = model.generate(**inputs, max_new_tokens=max_new_tokens,
-                                do_sample=False, pad_token_id=tokenizer.eos_token_id)
+                                do_sample=False, temperature=1.0, top_p=1.0, top_k=50,
+                                pad_token_id=tokenizer.eos_token_id)
     return tokenizer.decode(output[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
+
+
+def save_feedback(path, messages, corrected, adapter=None, approved=False):
+    """Save the complete prompt and human target; never update weights during chat."""
+    if len(messages) < 3 or messages[-1]["role"] != "assistant":
+        raise ValueError("Ask a question before saving feedback")
+    if not corrected.strip():
+        raise ValueError("Correction cannot be empty")
+    prompt = messages[:-1]
+    group = "feedback-" + hashlib.sha256(
+        json.dumps(prompt, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    row = {"group": group, "messages": [dict(m) for m in prompt] + [
+        {"role": "assistant", "content": corrected.strip()}],
+        "source": "human-approved" if approved else "human-correction",
+        "adapter": adapter, "rejected_response": None if approved else messages[-1]["content"]}
+    path = Path(path)
+    existing = read_rows(path) if path.exists() else []
+    existing = [r for r in existing if r["group"] != group] + [row]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in existing),
+                         encoding="utf-8")
+    temporary.replace(path)
+    return row
 
 
 def encode(tokenizer, row, max_length):
@@ -124,11 +171,12 @@ def train(args):
     output = Path(args.output)
     if output.exists() and any(output.iterdir()):
         raise ValueError(f"Output is not empty: {output}")
-    tokenizer, model, rev = load()
+    tokenizer, model, rev = load(args.adapter, trainable=True)
     device = torch.device(args.device)
     model.config.use_cache = False
-    model = get_peft_model(model, LoraConfig(r=8, lora_alpha=16, lora_dropout=0.05,
-        target_modules=["q_proj", "v_proj"], bias="none", task_type="CAUSAL_LM"))
+    if not args.adapter:
+        model = get_peft_model(model, LoraConfig(r=8, lora_alpha=16, lora_dropout=0.05,
+            target_modules=["q_proj", "v_proj"], bias="none", task_type="CAUSAL_LM"))
     model.to(device)
     model.enable_input_require_grads()
     model.print_trainable_parameters()
@@ -168,6 +216,7 @@ def train(args):
     model.save_pretrained(output, safe_serialization=True)
     tokenizer.save_pretrained(output)
     run = {"base_model": BASE, "base_revision": rev, "device": str(device), "seed": SEED,
+        "parent_adapter": args.adapter,
         "steps": args.steps, "gradient_accumulation": args.accumulation,
         "learning_rate": args.learning_rate, "max_length": args.max_length,
         "train_sha256": digest(args.train), "dev_sha256": digest(args.dev),
@@ -188,15 +237,13 @@ def main():
     t.add_argument("--steps", type=int, default=10); t.add_argument("--accumulation", type=int, default=1)
     t.add_argument("--learning-rate", type=float, default=1e-4); t.add_argument("--max-length", type=int, default=1024)
     t.add_argument("--output", required=True)
+    t.add_argument("--adapter", help="Continue an existing adapter with a fresh optimizer")
     e = sub.add_parser("evaluate")
     e.add_argument("--adapter"); e.add_argument("--data", required=True)
     e.add_argument("--output", required=True); e.add_argument("--limit", type=int, default=0)
     c = sub.add_parser("chat")
-    c.add_argument("--adapter", required=True); c.add_argument("--system", default=(
-        "You are a cautious agricultural information assistant for coffee farmers in Masaka. "
-        "Reply in clear Luganda. Ask follow-up questions when details matter. Do not invent "
-        "pesticide doses or claim a definite diagnosis; recommend a local extension worker "
-        for serious or uncertain cases."))
+    c.add_argument("--adapter"); c.add_argument("--system", default=LANGUAGE_SYSTEM)
+    c.add_argument("--feedback", default=str(ROOT / "datasets/luganda-feedback/train.jsonl"))
     c.add_argument("--max-new-tokens", type=int, default=300)
     args = p.parse_args()
     if args.command == "check":
@@ -218,23 +265,44 @@ def main():
         predictions = []
         for i, row in enumerate(data, 1):
             pred = answer(tok, model, row["messages"][:-1], 300)
-            predictions.append({"group": row["group"], "source": row["messages"][1]["content"],
-                                "reference": row["messages"][2]["content"], "prediction": pred})
+            predictions.append({"group": row["group"], "source": row["messages"][-2]["content"],
+                                "reference": row["messages"][-1]["content"], "prediction": pred})
             print(f"Evaluated {i}/{len(data)}", flush=True)
         report = {"base_model": BASE, "revision": rev, "adapter": args.adapter,
                   "data_sha256": digest(args.data), "predictions": predictions,
-                  "note": "Automatic translation metrics supplement human agricultural safety review."}
+                  "note": "Review Luganda correctness, meaning, and naturalness with a fluent speaker."}
         (Path(args.output)).parent.mkdir(parents=True, exist_ok=True)
         Path(args.output).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-        print("Saved predictions. Use a fluent Luganda speaker and agricultural reviewer for scoring.")
+        print("Saved predictions. Use a fluent Luganda speaker for scoring.")
     else:
         runtime(args); tok, model, _ = load(args.adapter); model.to(args.device)
         messages = [{"role": "system", "content": args.system}]
-        print("Type /quit to exit.")
+        print("Commands: /correct YOUR ANSWER, /good, /reset, /quit")
+        print("Use /correct immediately after a wrong reply, before sending another question.")
+        print(f"Human feedback is saved to {args.feedback}; weights change only during training.")
         while True:
             try: question = input("You: ").strip()
             except (EOFError, KeyboardInterrupt): break
             if question == "/quit": break
+            if question == "/reset":
+                messages = [{"role": "system", "content": args.system}]
+                print("Conversation cleared. Saved feedback is retained.")
+                continue
+            if question == "/good" or question == "/correct" or question.startswith("/correct "):
+                corrected = messages[-1]["content"] if question == "/good" else question[len("/correct"):].strip()
+                try:
+                    row = save_feedback(args.feedback, messages, corrected, args.adapter,
+                                        approved=question == "/good")
+                except ValueError as error:
+                    print(error)
+                else:
+                    messages[-1] = dict(row["messages"][-1])
+                    print(f"Saved feedback for: {row['messages'][-2]['content']}")
+                    print("Saved your approved answer for later training. Model weights are unchanged.")
+                continue
+            if question.startswith("/"):
+                print("Unknown command. Use /correct YOUR ANSWER, /good, /reset, or /quit.")
+                continue
             if question:
                 messages.append({"role": "user", "content": question})
                 response = answer(tok, model, messages, args.max_new_tokens)

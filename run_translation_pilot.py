@@ -16,6 +16,7 @@ def main():
     parser.add_argument("--device", choices=["cpu", "mps"], default="cpu")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "pilot-workflow")
     parser.add_argument("--eval-limit", type=int, default=16)
+    parser.add_argument("--direction", choices=["eng-lug", "lug-eng", "both"], default="eng-lug")
     args = parser.parse_args()
     output = args.output.resolve()
     if (output / "baseline-dev.json").exists() or (output / "adapter").exists():
@@ -27,10 +28,10 @@ def main():
         ("runtime_check", ["check"]),
         ("dataset_check_and_csv_export", ["data"]),
         ("download_base_model", ["download"]),
-        ("baseline_dev_evaluation", ["evaluate", "--limit", str(args.eval_limit),
+        ("baseline_dev_evaluation", ["evaluate", "--direction", args.direction, "--limit", str(args.eval_limit),
                                      "--output", str(output / "baseline-dev.json")]),
-        ("pilot_training", ["train", "--samples", "100", "--steps", "10", "--output", str(adapter)]),
-        ("adapter_dev_evaluation", ["evaluate", "--adapter", str(adapter), "--limit", str(args.eval_limit),
+        ("pilot_training", ["train", "--direction", args.direction, "--samples", "100", "--steps", "10", "--output", str(adapter)]),
+        ("adapter_dev_evaluation", ["evaluate", "--adapter", str(adapter), "--direction", args.direction, "--limit", str(args.eval_limit),
                                     "--output", str(output / "adapter-dev.json")]),
     ]
     status = {"pid": os.getpid(), "started_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),

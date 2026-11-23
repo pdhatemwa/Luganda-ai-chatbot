@@ -1,4 +1,23 @@
-# Luganda coffee-farming advice assistant for Masaka
+# School project: Luganda language adaptation, then a farming assistant
+
+## Required order of work
+
+**Phase 1 is the current objective:** use the supplied SALT English–Luganda
+sentence pairs to improve prediction of the next Luganda token during translation.
+Evaluate on held-out examples and assess whether generated Luganda preserves
+meaning and is natural and grammatically correct. Measure token accuracy
+separately if claiming a percentage of correct predictions; cross-entropy loss
+does not provide that percentage.
+
+The active full SALT training job is Qwen (`train_salt.py`,
+`outputs/salt-luganda-full`), and the user has chosen to keep it running. NLLB's
+separate translation pipeline has completed only short smoke tests. These models
+have independent parameters. Do not treat training either one as training the
+other, or switch the active model without an explicit decision.
+
+**Phase 2 comes later:** specialize for coffee-farming assistance in Masaka only
+after adequate Luganda language competence has been demonstrated. The following
+sections describe that intended eventual assistant, not the current training data.
 
 ## Problem and intended users
 
@@ -38,9 +57,9 @@ Hugging Face base weights and tokenizer for training, then pair the resulting
 adapter with the identical model revision for inference. Confirm that the Mac's
 RAM and CPU/GPU can handle the training precision before selecting a full run.
 
-The earlier Colab LoRA template targets Qwen2.5-1.5B-Instruct and can provide a
-GPU fallback if local training is too slow. Its old synthetic business examples
-are not agricultural data and must not be reused as evidence of project quality.
+Use the model's matching base revision, tokenizer and adapter for evaluation.
+A reviewed school-project GPU training workflow may be considered if local
+training is too slow; no alternative training environment is assumed to exist.
 
 ## Evaluation and demonstration
 

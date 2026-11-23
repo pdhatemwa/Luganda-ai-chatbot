@@ -1,6 +1,7 @@
 """Prepare SALT English/Luganda translation examples, without downloading audio."""
 
 import json
+import argparse
 import re
 import unicodedata
 from pathlib import Path
@@ -19,11 +20,17 @@ def clean(value):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    args = parser.parse_args()
+    output = args.output
+    if output.exists() and any(output.iterdir()):
+        raise ValueError("Prepared data already exist. Use a new --output; original splits are never overwritten.")
     revision = HfApi().dataset_info("Sunbird/salt", token=True).sha
     dataset = load_dataset(
         "Sunbird/salt", "text-all", revision=revision, streaming=True, token=True
     )
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
     summary = {
         "dataset": "Sunbird/salt",
         "config": "text-all",
@@ -37,7 +44,7 @@ def main():
     for split in ("test", "dev", "train"):
         stats = {"source_rows": 0, "missing_text": 0, "overlap_or_duplicate": 0,
                  "kept_pairs": 0, "examples": 0}
-        destination = OUTPUT / f"{split}.jsonl"
+        destination = output / f"{split}.jsonl"
         with destination.open("w", encoding="utf-8") as handle:
             for row in dataset[split]:
                 stats["source_rows"] += 1
@@ -79,10 +86,10 @@ def main():
             raise ValueError(f"No usable examples in {split}; inspect the data before training.")
         summary["splits"][split] = stats
         print(f"{split}: {json.dumps(stats)}", flush=True)
-    (OUTPUT / "manifest.json").write_text(
+    (output / "manifest.json").write_text(
         json.dumps(summary, indent=2) + "\n", encoding="utf-8"
     )
-    print(f"\nPrepared files: {OUTPUT}")
+    print(f"\nPrepared files: {output}")
     print("Preparation complete. No model training has been started.")
 
 

@@ -16,8 +16,10 @@ ROOT = Path(__file__).resolve().parent
 os.environ.setdefault("HF_HOME", str(ROOT / ".cache" / "huggingface"))
 # Intel macOS PyTorch 2.2 lacks some MPS generation operators (for example isin).
 os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
+os.environ.setdefault("USE_TF", "0")
 DATA = ROOT / "datasets" / "salt-luganda"
 BASE = "facebook/nllb-200-distilled-600M"
+PINNED_REVISION = "f8d333a098d19b4fd9a8b18f94170487ad3f821d"
 LANGS = {"eng-lug": ("eng_Latn", "lug_Latn"), "lug-eng": ("lug_Latn", "eng_Latn")}
 SEED = 42
 
@@ -25,21 +27,25 @@ SEED = 42
 def save_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
 
 
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def rows(split):
+def rows(split, direction="both", data_dir=None):
     result = []
-    with (DATA / f"{split}.jsonl").open(encoding="utf-8") as handle:
+    with (Path(data_dir or DATA) / f"{split}.jsonl").open(encoding="utf-8") as handle:
         for line in handle:
             row = json.loads(line)
-            direction = row["direction"]
-            if direction not in LANGS:
-                raise ValueError(f"Unknown direction: {direction}")
+            row_direction = row["direction"]
+            if row_direction not in LANGS:
+                raise ValueError(f"Unknown direction: {row_direction}")
+            if direction != "both" and row_direction != direction:
+                continue
             messages = row["messages"]
             if [m["role"] for m in messages] != ["system", "user", "assistant"]:
                 raise ValueError("Invalid message roles")
@@ -47,24 +53,26 @@ def rows(split):
             target = messages[2]["content"].strip()
             if not source or not target:
                 raise ValueError("Empty source or target")
-            result.append({"source_id": row["source_id"], "direction": direction,
+            result.append({"source_id": row["source_id"], "direction": row_direction,
                            "source": source, "target": target})
     if not result:
         raise ValueError(f"Empty split: {split}")
     return result
 
 
-def subset(data, limit):
+def subset(data, limit, seed=SEED):
     """Deterministic, balanced selection, independent of input row order."""
     if limit <= 0:
         return data
     chosen = []
-    for index, direction in enumerate(LANGS):
-        candidates = [r for r in data if r["direction"] == direction]
-        random.Random(SEED).shuffle(candidates)
-        count = limit // 2 + (1 if index == 0 and limit % 2 else 0)
+    available = [direction for direction in LANGS if any(r["direction"] == direction for r in data)]
+    for index, direction in enumerate(available):
+        candidates = sorted((r for r in data if r["direction"] == direction),
+                            key=lambda r: str(r["source_id"]))
+        random.Random(seed).shuffle(candidates)
+        count = limit // len(available) + (1 if index < limit % len(available) else 0)
         chosen.extend(candidates[:count])
-    random.Random(SEED).shuffle(chosen)
+    random.Random(seed).shuffle(chosen)
     return chosen
 
 
@@ -117,13 +125,14 @@ def check_runtime(args):
 
 
 def base_revision():
-    from huggingface_hub import model_info
     pin = ROOT / "outputs" / "base-revision.json"
     if pin.exists():
-        return json.loads(pin.read_text())["revision"]
-    revision = model_info(BASE, token=False).sha
-    save_json(pin, {"model": BASE, "revision": revision})
-    return revision
+        saved = json.loads(pin.read_text())
+        if saved["model"] != BASE:
+            raise ValueError("The pinned base manifest belongs to another model")
+        return saved["revision"]
+    save_json(pin, {"model": BASE, "revision": PINNED_REVISION})
+    return PINNED_REVISION
 
 
 def download():
@@ -136,22 +145,28 @@ def download():
     print(f"Pinned model downloaded: {path}", flush=True)
 
 
-def load_model(adapter=None):
+def load_model(adapter=None, trainable=False):
     import torch
     from huggingface_hub import hf_hub_download
     from transformers import AutoConfig, AutoModelForSeq2SeqLM, AutoTokenizer
     if adapter:
+        adapter = Path(adapter)
+        if (adapter / "best.json").exists():
+            adapter = adapter / json.loads((adapter / "best.json").read_text())["checkpoint"]
         manifest = json.loads((Path(adapter) / "run.json").read_text())
+        if manifest.get("base_model") != BASE:
+            raise ValueError("This adapter is not an NLLB-600M adapter")
         revision = manifest["base_revision"]
     else:
         revision = base_revision()
     print(f"Loading {BASE} at {revision} on CPU...", flush=True)
     tokenizer = AutoTokenizer.from_pretrained(BASE, revision=revision, src_lang="eng_Latn",
-                                             tgt_lang="lug_Latn")
+                                             tgt_lang="lug_Latn", local_files_only=True,
+                                             clean_up_tokenization_spaces=False)
     # This official checkpoint publishes .bin weights, not safetensors. Load only
     # tensors from the pinned upstream file, then save our own adapters as safetensors.
-    config = AutoConfig.from_pretrained(BASE, revision=revision)
-    weights = hf_hub_download(BASE, "pytorch_model.bin", revision=revision)
+    config = AutoConfig.from_pretrained(BASE, revision=revision, local_files_only=True)
+    weights = hf_hub_download(BASE, "pytorch_model.bin", revision=revision, local_files_only=True)
     state = torch.load(weights, map_location="cpu", weights_only=True)
     model = AutoModelForSeq2SeqLM.from_config(config, torch_dtype=torch.float32)
     model.name_or_path = BASE
@@ -159,7 +174,7 @@ def load_model(adapter=None):
     del state
     if adapter:
         from peft import PeftModel
-        model = PeftModel.from_pretrained(model, adapter)
+        model = PeftModel.from_pretrained(model, adapter, is_trainable=trainable)
     return tokenizer, model, revision
 
 
@@ -172,96 +187,33 @@ def encode(tokenizer, row, max_length):
 
 
 def train(args):
-    torch = runtime(args.threads)
-    device = device_for(torch, args.device)
-    from peft import LoraConfig, TaskType, get_peft_model
-    from transformers import DataCollatorForSeq2Seq
-    output = Path(args.output)
-    if output.exists() and any(output.iterdir()):
-        raise ValueError(f"Output directory is not empty: {output}. Choose a new --output.")
-    if args.steps < 1 or args.accumulation < 1:
-        raise ValueError("Steps and accumulation must be positive")
-    # Check all split groups before training, without using test text for tuning.
-    check_data()
-    all_training = rows("train")
-    training = subset(all_training, args.samples)
-    tokenizer, model, revision = load_model()
-    model.config.use_cache = False
-    model = get_peft_model(model, LoraConfig(task_type=TaskType.SEQ_2_SEQ_LM, revision=revision,
-        r=8, lora_alpha=16, lora_dropout=0.05, target_modules=["q_proj", "v_proj"]))
-    model.to(device)
-    model.print_trainable_parameters()
-    encoded = [encode(tokenizer, row, args.max_length) for row in training]
-    collator = DataCollatorForSeq2Seq(tokenizer, model=model, label_pad_token_id=-100)
-    optimizer = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=args.learning_rate)
-    model.train()
-    order = list(range(len(encoded)))
-    random.Random(SEED).shuffle(order)
-    cursor = 0
-    logs = []
-    start = time.perf_counter()
-    for step in range(1, args.steps + 1):
-        optimizer.zero_grad(set_to_none=True)
-        loss_sum = 0.
-        step_start = time.perf_counter()
-        for _ in range(args.accumulation):
-            if cursor == len(order):
-                random.Random(SEED + step).shuffle(order)
-                cursor = 0
-            batch = {k: v.to(device) for k, v in collator([encoded[order[cursor]]]).items()}
-            cursor += 1
-            loss = model(**batch).loss
-            if not torch.isfinite(loss):
-                raise ValueError("Non-finite training loss")
-            (loss / args.accumulation).backward()
-            loss_sum += loss.item()
-        torch.nn.utils.clip_grad_norm_((p for p in model.parameters() if p.requires_grad), 1.)
-        optimizer.step()
-        if device.type == "mps":
-            torch.mps.synchronize()
-        log = {"step": step, "loss": loss_sum / args.accumulation,
-               "seconds": time.perf_counter() - step_start}
-        logs.append(log)
-        print(json.dumps(log), flush=True)
-    elapsed = time.perf_counter() - start
-    output.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(output, safe_serialization=True)
-    tokenizer.save_pretrained(output)
-    run = {"base_model": BASE, "base_revision": revision, "seed": SEED, "device": str(device),
-           "steps": args.steps, "gradient_accumulation": args.accumulation,
-           "learning_rate": args.learning_rate, "max_length": args.max_length,
-           "training_examples_available": len(training), "seconds": elapsed,
-           "mean_seconds_per_step": elapsed / args.steps,
-           "estimated_seconds_per_epoch": elapsed / args.steps * math.ceil(len(training) / args.accumulation),
-           "estimated_seconds_full_dataset_epoch": elapsed / args.steps * math.ceil(len(all_training) / args.accumulation),
-           "train_sha256": digest(DATA / "train.jsonl"),
-           "dataset_manifest": json.loads((DATA / "manifest.json").read_text()),
-           "selected_examples": [{"source_id": r["source_id"], "direction": r["direction"]} for r in training],
-           "logs": logs,
-           "versions": {n: importlib.metadata.version(n) for n in ("torch", "transformers", "peft")}}
-    save_json(output / "run.json", run)
-    print(f"Saved adapter to {output}. This run does not prove improved translation quality.", flush=True)
+    """Use the monitored NLLB pipeline; retain the public Python entry point."""
+    from nllb_training import train as monitored_train
+    return monitored_train(args)
 
 
-def predict(tokenizer, model, text, direction, max_length=256):
+def predict(tokenizer, model, text, direction, max_length=256, num_beams=1):
     import torch
     if direction not in LANGS:
         raise ValueError("Choose eng-lug or lug-eng")
     tokenizer.src_lang, tokenizer.tgt_lang = LANGS[direction]
+    target_id = tokenizer.convert_tokens_to_ids(LANGS[direction][1])
+    if target_id is None or target_id == tokenizer.unk_token_id:
+        raise ValueError("Tokenizer does not recognize the target language identifier")
     inputs = tokenizer(text, return_tensors="pt").to(next(model.parameters()).device)
     if inputs["input_ids"].shape[1] > max_length:
         raise ValueError(f"Input exceeds {max_length} tokens; translate a shorter sentence.")
     model.eval()
     with torch.inference_mode():
-        tokens = model.generate(**inputs, forced_bos_token_id=tokenizer.convert_tokens_to_ids(LANGS[direction][1]),
-                                max_new_tokens=max_length, num_beams=1, do_sample=False)
-    return tokenizer.batch_decode(tokens, skip_special_tokens=True)[0]
+        tokens = model.generate(**inputs, forced_bos_token_id=target_id,
+                                max_new_tokens=max_length, num_beams=num_beams, do_sample=False)
+    return tokenizer.batch_decode(tokens, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
 
 
 def evaluate(args):
     torch = runtime(args.threads)
     from sacrebleu.metrics import BLEU, CHRF
-    selected = subset(rows(args.split), args.limit)
+    selected = subset(rows(args.split, direction=args.direction), args.limit)
     tokenizer, model, revision = load_model(args.adapter)
     model.to(device_for(torch, args.device))
     predictions = []
@@ -299,14 +251,11 @@ def main():
     commands.add_parser("data")
     commands.add_parser("download")
     training = commands.add_parser("train")
-    training.add_argument("--steps", type=int, default=10)
-    training.add_argument("--samples", type=int, default=100, help="0 uses all training examples")
-    training.add_argument("--accumulation", type=int, default=1)
-    training.add_argument("--learning-rate", type=float, default=1e-4)
-    training.add_argument("--max-length", type=int, default=256)
-    training.add_argument("--output", default="outputs/nllb-pilot")
+    from nllb_training import training_arguments
+    training_arguments(training)
     evaluation = commands.add_parser("evaluate")
     evaluation.add_argument("--adapter")
+    evaluation.add_argument("--direction", choices=["both", *LANGS], default="eng-lug")
     evaluation.add_argument("--split", choices=["dev", "test"], default="dev")
     evaluation.add_argument("--limit", type=int, default=16, help="0 evaluates the complete split")
     evaluation.add_argument("--output", required=True)

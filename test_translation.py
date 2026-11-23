@@ -4,13 +4,27 @@ import copy
 import tempfile
 import unittest
 
-from translation import LANGS, rows, subset
+from translation import BASE, LANGS, base_revision, encode, rows, subset
 
 import torch
 from peft import LoraConfig, PeftModel, TaskType, get_peft_model
 from transformers import M2M100Config, M2M100ForConditionalGeneration
 
 class TranslationTests(unittest.TestCase):
+    def test_cached_nllb_tokenizer_uses_correct_source_and_target_languages(self):
+        from transformers import AutoTokenizer
+        try:
+            tokenizer = AutoTokenizer.from_pretrained(BASE, revision=base_revision(), local_files_only=True,
+                                                      clean_up_tokenization_spaces=False)
+        except OSError:
+            self.skipTest("Pinned tokenizer is not cached")
+        for direction, (source_lang, target_lang) in LANGS.items():
+            row = {"source_id": 1, "direction": direction, "source": "Hello", "target": "Hello"}
+            result = encode(tokenizer, row, 256)
+            self.assertEqual(result["input_ids"][0], tokenizer.convert_tokens_to_ids(source_lang))
+            self.assertEqual(result["labels"][0], tokenizer.convert_tokens_to_ids(target_lang))
+            self.assertEqual(result["labels"][-1], tokenizer.eos_token_id)
+
     def test_mps_translation_training_step_when_available(self):
         if not torch.backends.mps.is_available():
             self.skipTest("MPS is not available")
@@ -56,6 +70,11 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(selection, subset(data, 10))
         for direction in LANGS:
             self.assertEqual(sum(r["direction"] == direction for r in selection), 5)
+
+    def test_selection_is_independent_of_input_order_and_supports_one_direction(self):
+        data = [{"direction": "eng-lug", "source_id": i} for i in range(20)]
+        self.assertEqual(subset(data, 10), subset(list(reversed(data)), 10))
+        self.assertEqual(len(subset(data, 10)), 10)
 
     def test_lora_updates_and_roundtrips_without_changing_frozen_weights(self):
         torch.set_num_threads(2)
