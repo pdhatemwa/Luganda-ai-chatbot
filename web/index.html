@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mulimiAI — Farming, in conversation</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="mulimiAI home"><img src="/favicon.svg" alt=""><span>mulimi<span class="ai">AI</span></span></a>
+    <p class="sidebar-tag">Farming, in conversation.</p>
+    <button class="new-chat" id="new-chat"><span aria-hidden="true">＋</span> New conversation</button>
+    <div class="sidebar-note"><span class="small-label">GROWN FROM LANGUAGE</span><p>A school project exploring farming conversations in Luganda.</p><div class="plant" aria-hidden="true"><div class="stem"></div><div class="leaf leaf-one"></div><div class="leaf leaf-two"></div><div class="soil"></div></div></div>
+    <div class="sidebar-bottom"><span class="local-dot"></span> Runs on this Mac <button id="about-open" aria-label="About this project">ⓘ</button></div>
+  </aside>
+  <main>
+    <header><div class="header-label"><span class="header-dot"></span> YOUR FARMING ASSISTANT</div><span class="demo-tag">School demo</span></header>
+    <section id="conversation" class="conversation" aria-label="Conversation" aria-live="polite">
+      <div class="welcome" id="welcome"><div class="welcome-mark"><img src="/favicon.svg" alt=""></div><span class="eyebrow">A PLACE TO ASK & LEARN</span><h1>What’s growing<br>on your mind?</h1><p>Ask a basic farming question in English or Luganda.<br>mulimiAI will try to help you in Luganda.</p>
+        <div class="suggestions"><button data-prompt="What conditions help eggplants grow well?"><span>01</span> Growing crops <b aria-hidden="true">↗</b></button><button data-prompt="How does manure help the soil?"><span>02</span> Caring for soil <b aria-hidden="true">↗</b></button><button data-prompt="How can I start growing coffee?"><span>03</span> Growing coffee <b aria-hidden="true">↗</b></button></div>
+      </div>
+      <div id="messages" class="messages"></div>
+    </section>
+    <div class="composer-area"><div id="notice" class="notice" role="status">Loading the local model. This can take a minute…</div><form id="chat-form" class="composer"><textarea id="question" rows="1" maxlength="1200" placeholder="Ask mulimiAI a farming question…" aria-label="Your farming question" disabled></textarea><button id="send" type="submit" aria-label="Send question" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button></form><p class="fine-print">Experimental model. Answers may be incomplete or incorrect.<span>English & Luganda</span></p></div>
+  </main>
+  <dialog id="about"><button class="close-dialog" id="about-close" aria-label="Close">×</button><span class="eyebrow">THE SCHOOL PROJECT</span><h2>A small model.<br>A practical demonstration.</h2><p>mulimiAI uses our locally fine-tuned Qwen2.5-1.5B-Instruct model with its completed SALT LoRA adapter. No external AI service generates the replies.</p><p>We add relevant agricultural sentence pairs from the SALT <strong>training split</strong> as reference context. SALT contains translations, not a validated agricultural question-answer dataset.</p><div id="model-details" class="model-details"></div><p class="about-foot">This is an academic demonstration of fine-tuning and local inference. It has not been validated as an agricultural advisory service.</p></dialog>
+</body>
+</html>

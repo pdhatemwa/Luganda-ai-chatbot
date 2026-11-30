@@ -1,0 +1,775 @@
+{"id": "salt-1", "english": "Eggplants always grow best under warm conditions.", "luganda": "Bbiringanya lubeerera asinga kukulira mu mbeera ya bugumu"}
+{"id": "salt-2", "english": "Farmland is sometimes a challenge to farmers.", "luganda": "Ettaka ly'okulimirako n'okulundirako ebiseera ebimu kisoomooza abalimi"}
+{"id": "salt-3", "english": "Farmers should be encouraged to grow more coffee.", "luganda": "Abalimi balina okukubirizibwa okwongera okulima emmwanyi"}
+{"id": "salt-4", "english": "Uganda is focusing on farming.", "luganda": "Uganda essira eritadde ku bulimi."}
+{"id": "salt-7", "english": "Cassava stems are always needed for planting.", "luganda": "Emiti gya muwogo lubeerera gyetaagibwa mu kusimba"}
+{"id": "salt-8", "english": "The garden has diseased tomato plants.", "luganda": "Ennimiro erimu ennyaanya endwadde"}
+{"id": "salt-10", "english": "The radio station has given us a platform to sell our vegetables.", "luganda": "Laadiyo etuwadde akadaala okutunda enva endiirwa zaffe"}
+{"id": "salt-11", "english": "Mobile phones have enabled me to get pesticide information for beans.", "luganda": "Essimu zinnyambyeko okufuna obubaka ku ddagala ly'ebijanjaalo"}
+{"id": "salt-13", "english": "Market information for bananas should be given to all farmers.", "luganda": "Obubaka ku katale k'amatooke bulina okuweebwa abalimi bonna"}
+{"id": "salt-14", "english": "Farmers need information on companies that have good seedlings for tomatoes.", "luganda": "Abalimi beetaaga obubaka ku makampuni agalina ensigo y'ennyaanya ennungi"}
+{"id": "salt-15", "english": "Some of the shops where farmers can get fertilizers and good planting materials.", "luganda": "Amaduuka agamu abalimi gye basobola okufuna ebigimusa n'ebikozesebwa ebirungi mu kusimba"}
+{"id": "salt-16", "english": "Farming programs on radio provide information on how to access cassava planting materials.", "luganda": "Pulogulaamu z'obulimi ku laadiyo ziwa obubaka ku ngeri y'okufunamu ebikozesebwa mu kusimba muwogo."}
+{"id": "salt-17", "english": "There are several cassava varieties that can grow in that area.", "luganda": "Waliwo ebika bya muwogo eby'enjawulo ebisobola okudda mu kifo ekyo"}
+{"id": "salt-18", "english": "When farmers get information about disease outbreaks early, it helps them to plan better.", "luganda": "Abalimi bwe bamanyisibwa amangu ku kubalukawo kw'obulwadde, kibayambako okweteekateeka obulungi"}
+{"id": "salt-19", "english": "Farmers can benefit a lot from advice on disease control.", "luganda": "Abalimi basobola okugasibwa ennyo okuva mu kuwabulwa ku kutangira obulwadde"}
+{"id": "salt-20", "english": "Every Monday, farmers are given advice on coffee growing.", "luganda": "Buli Mande, abalimi bawabulwa ku nnima y'emmwanyi"}
+{"id": "salt-21", "english": "Farmers need weather advice to help them plan better.", "luganda": "Abalimi beetaaga amagezi ku mbeera y'obudde okubayambako okuteekateeka obulungi"}
+{"id": "salt-22", "english": "The ministry has provided advice to farmers on how to plant cassava.", "luganda": "Minisitule ewadde abalimi amagezi ku nsimba ya muwogo."}
+{"id": "salt-25", "english": "Some of the important practices in agriculture: spacing, weeding, pest and disease control.", "luganda": "Ebimu ku bikolebwa eby'omugaso mu bulimi: okuwa amabanga, okukoola, n'okutangira ebiwuka n'obulwadde."}
+{"id": "salt-26", "english": "Farmers are given a platform to ask any agricultural related questions.", "luganda": "Abalimi baweebwa omwagaanya okubuuza ekibuuzo kyonna ekikwata ku byobulimi n'obulunzi."}
+{"id": "salt-27", "english": "Farmers are advised to grow crop varieties with high demand.", "luganda": "Abalimi baweereddwa amagezi okulima ebika by'ebirime eby'enjawulo ebyetaagibwa ennyo."}
+{"id": "salt-28", "english": "There are several recommendable pesticides when spraying beans.", "luganda": "Waliwo eddagala ery'enjawulo erisembebwa ng'okufuuyira ebijanjaalo."}
+{"id": "salt-29", "english": "Agriculture has a lot of benefits for smallholder farmers.", "luganda": "Obulimi n'obulunzi burina emiganyulo mingi kubalimi balimira n'okulundira awafunda."}
+{"id": "salt-30", "english": "The production of different crop varieties is what will help that man.", "luganda": "Okulima ebirime eby'enjawulo kye kijja okuyamba omusajja oyo."}
+{"id": "salt-33", "english": "Information on how to grow citrus fruits and vegetables is very useful for farmers.", "luganda": "Obubaka ku nnima y'ekibala kya citrus n'enva endiirwa bwa mugaso nnyo eri abalimi."}
+{"id": "salt-35", "english": "Some radio discussions highlight the good markets for farmers' produce.", "luganda": "Okukubaganya ebirowoozo okumu ku laadiyo kusonga ku butale bw'ebirime by'abalimi obulungi."}
+{"id": "salt-36", "english": "Farming programs aired on radio help farmers to know the good planting seasons.", "luganda": "Pulogulaamu z'ebyobulimi eziweerezebwa ku laadiyo ziyamba balimi okumanya sizoni ennungi ez'okusimbiramu."}
+{"id": "salt-37", "english": "Farmers gain knowledge on planting good seeds, and the diseases affecting their crops.", "luganda": "Abalimi bafuna amagezi ku kusimba ensigo ennungi n'endwadde ezikosa ebirime byabwe."}
+{"id": "salt-38", "english": "Certain organisations provide information to farmers on crop inputs and varieties via radio.", "luganda": "Ebitongole ebimu biwa abalimi obubaka ku nsigo n'ebika eby'enjawulo okuyita ku laadiyo."}
+{"id": "salt-39", "english": "The birds have eaten all the maize cobs in that woman's garden.", "luganda": "Ebinyonyi biridde ebikongoliro bya kasooli byonna mu nnimiro y'omukazi."}
+{"id": "salt-42", "english": "Maize leaf rust causes the tip of a leaf to dry.", "luganda": "Okumyukirira kw'ebikoola bya kasooli kireetera akasongezo k'ekikoola okukala."}
+{"id": "salt-45", "english": "One of the symptoms of maize leaf rust and maize blight is yellowing leaves.", "luganda": "Akamu ku bubonero bwa maize leaf rust ne maize blight bye bikoola okufuuka ebya kyenvu."}
+{"id": "salt-47", "english": "The patches on the leaves is not a good sign for the crop.", "luganda": "Obubalabala ku bikoola si kabonero kalungi ku birime."}
+{"id": "salt-48", "english": "The top part of the maize plant has been eaten by these loitering goats.", "luganda": "Ekitundu kya kasoolo ekya waggulu kiriiriddwa embuzi zino ezitaayaaya."}
+{"id": "salt-50", "english": "Weeding is a good farming practice that everyone should know about.", "luganda": "Okukoola kikolwa ky'okulima ekirungi buli omu kyalina okumanyaako."}
+{"id": "salt-51", "english": "The sorghum is good and healthy and this will give us better yields.", "luganda": "Omuwemba mulamu bulungi era kino kijja kutuwa amakungula amalungi."}
+{"id": "salt-54", "english": "Some of the groundnut plants have been eaten by termites.", "luganda": "Ebimu ku bikolo by'ebinyeebwa biriiriddwa enkuyege."}
+{"id": "salt-57", "english": "The animals that loiter through the garden have damaged all the crops.", "luganda": "Ensolo ezitaayaayiza mu nnimiro zoonoonye ebirime byonna mu nnimiro."}
+{"id": "salt-59", "english": "The poor banana yields are as a result of maize leaf rust.", "luganda": "Amakungula g'amatooke amabi gavudde ku maize leaf rust."}
+{"id": "salt-60", "english": "Stunted growth of the bananas is a result of weeds in the garden.", "luganda": "Okukonziba kw'amatooke kuva ku muddo mu nnimiro."}
+{"id": "salt-61", "english": "This damaged plant might have been eaten by the Fall armyworm.", "luganda": "Ekimera kino ekyonoonese kiyinza okuba nga kyaliiriddwa akasaanyi ka armyworm."}
+{"id": "salt-63", "english": "The top shoot has been eaten by the Fall armyworm.", "luganda": "Ekitundu kya waggulu kiriiriddwa akasaanyi ka armyworm."}
+{"id": "salt-64", "english": "The maize is in a bushy garden and it has leaf rust.", "luganda": "Kasooli ali mu nnimiro ezise era alina n'ebikoola ebimyukiridde."}
+{"id": "salt-67", "english": "The tomato leaves are yellow and dry.", "luganda": "Ebikoola by'ennyaanya bya kyenvu era bikalu."}
+{"id": "salt-69", "english": "Normally the white spots on the maize leaves are brought about by the pests.", "luganda": "Bulijjo amabala ameeru ku bikoola bya kasooli galeetebwa biwuka."}
+{"id": "salt-71", "english": "The white spots on the Maize leaves are as a result of the Fall armyworm.", "luganda": "Amabala ameeru ku bikoola bya kasooli galeeteddwa akasaanyi ka armyworm."}
+{"id": "salt-72", "english": "The cassava leaves have yellow stripes at the base.", "luganda": "Ebikoola bya muwogo biriko ebikuubo bya kyenvu wansi."}
+{"id": "salt-74", "english": "The maize leaves are full of holes because they are being eaten by pests.", "luganda": "Ebikoola bya kasooli bijjudde ebituli kubanga biriibwa obuwuka."}
+{"id": "salt-75", "english": "A farmer in Bukujju village showed us some of the diseased plants in his garden.", "luganda": "Omulimi ku kyalo ky'e Bukujju yatulaze ebimu ku bimera ebirwadde mu nnimiro ye."}
+{"id": "salt-76", "english": "In Kayunga district, most of the gardens have diseased maize plantations.", "luganda": "Mu disitulikiti y'e Kayunga, ennimiro ezisinga zirimu kasooli omulwadde."}
+{"id": "salt-77", "english": "There are very many bean diseased plants in this area.", "luganda": "Waliwo ebijanjaalo bingi nnyo ebikwatiddwa obulwadde mu kitundu kino."}
+{"id": "salt-78", "english": "The brown colour on the coffee leaves is as a result of common rust.", "luganda": "Langi ya kitaka ku bikoola by'emwanyi ereeteddwa bulwadde common rust."}
+{"id": "salt-79", "english": "Fall Armyworm is feeding on the maize leaf.", "luganda": "Akasaanyi ka armyworm erya ku bikoola bya kasooli."}
+{"id": "salt-81", "english": "This maize plant has rust because of the disease.", "luganda": "Kasooli amyukiridde olw'ekirwadde."}
+{"id": "salt-82", "english": "The grains of this maize plant are bigger in size which is not normal.", "luganda": "Empeke z'ekikolo kya kasooli kino nnene mu kikula ekitali kya bulijjo."}
+{"id": "salt-83", "english": "Maize Streak Disease makes the middle line on the leaf to turn yellow.", "luganda": "Obulwadde bwa maize streak bufuula layini y'omumakkati g'ekikoola okufuuka eya kyenvu."}
+{"id": "salt-84", "english": "The goats have eaten the maize in the garden.", "luganda": "Embuzi ziridde kasooli mu nnimiro."}
+{"id": "salt-85", "english": "One of the symptoms of a plant affected by maize streak disease is yellow leaves.", "luganda": "Akamu ku bubonero bw'ekimera ekirumbiddwa obulwadde bwa maize streak bye bikoola ebya kyenvu."}
+{"id": "salt-86", "english": "The maize leaf has been eaten as a result of fall armyworm.", "luganda": "Ekikoola kya kasooli kiriiriddwa oluvannyuma lw'okulumbibwa akasaanyi ka armyworm."}
+{"id": "salt-87", "english": "This plant has been affected by the maize disease because the leaf has a grey colour.", "luganda": "Ekimera kino kikwatiddwa obulwadde bwa kasooli kubanga ekikoola kirina langi ya kivuuvu"}
+{"id": "salt-88", "english": "Maize has been affected by the Fall Army Worm.", "luganda": "Kasooli akwatiddwa akasaanyi ka armyworm."}
+{"id": "salt-90", "english": "People with small lands can practice farming to earn a living.", "luganda": "Abantu abalina ettaka ettono basobola okulima okufuna ssente."}
+{"id": "salt-91", "english": "The government encourages people to use good planting materials to get better yields.", "luganda": "Gavumenti ekubiriza abantu okukozesa ensigo ennungi okufuna amakungula amalungi."}
+{"id": "salt-92", "english": "Farmers have no market for maize.", "luganda": "Abalimi tebalina katale ka kasooli."}
+{"id": "salt-93", "english": "You can increase your harvest in the following ways.", "luganda": "Osobola okwongera ku makungula go mu ngeri zino."}
+{"id": "salt-94", "english": "Beekeeping generates food and income.", "luganda": "Okulunda enjuki kuvaamu emmere ne ssente."}
+{"id": "salt-96", "english": "Farmers in Uganda face a lot of challenges associated with crop diseases and the weather.", "luganda": "Abalimi mu Uganda basanga okusoomozeebwa kungi nnyo okwekuusa ku bulwadde bw'ebimera n'embeera y'obudde."}
+{"id": "salt-97", "english": "An expert in agriculture and nutrition dominated the food awards.", "luganda": "Omukugu mu bulimi n'endya yeefuze awaadi z'emmere."}
+{"id": "salt-110", "english": "Pineapple farmers want industries where they can change their fruits into other products.", "luganda": "Abalimi b'ennaanansi baagala amakolero gye basobola okukyusiza ebibala byabwe okufuuka ebyamaguzi ebirala."}
+{"id": "salt-133", "english": "Ankole clans make celebrations for their first annual harvest.", "luganda": "Ebika bya Ankole bijaguza olw'amakungula gaabyo agasooka mu mwaka."}
+{"id": "salt-346", "english": "Agricultural equipment is very expensive for farmers.", "luganda": "Ebintu by'ebyobulimi n'obulunzi bya buseere nnyo eri abalimi."}
+{"id": "salt-349", "english": "Other sectors like agriculture and business support education in one way or the other.", "luganda": "Ebitongole ebirala nga eky'ebyobulimi ne bizinensi biwanirira ebyenjigiriza mu ngeri emu oba endala."}
+{"id": "salt-549", "english": "Livestock can be a source of income.", "luganda": "Obulunzi busobola okuba ensibuko y'ensimbi."}
+{"id": "salt-578", "english": "Some farmers don't have enough money to rent more land.", "luganda": "Abalimi abamu tebalina ssente zimala okupangisa ettaka eddala."}
+{"id": "salt-710", "english": "Irrigation is an important practice in agriculture.", "luganda": "Okufukirira kikolwa kya mugaso mu bulimi."}
+{"id": "salt-711", "english": "Farming can improve standards of living.", "luganda": "Obulimi busobola okukyusa obulamu bw'omuntu."}
+{"id": "salt-713", "english": "Crop rotation increases plant yields.", "luganda": "Okulima ebirime eby'enjawulo buli sizoni kyongera ku makungula."}
+{"id": "salt-714", "english": "This will raise the productivity of farmers.", "luganda": "Kino kijja kwongera ku nkola y'abalimi."}
+{"id": "salt-715", "english": "The agricultural outreaches are being carried out across the country.", "luganda": "Kaweefube w'okulambula ebyobulimi agenda mu maaso okwetooloola eggwanga."}
+{"id": "salt-716", "english": "Different means are being used by authorities to educate communities about agriculture.", "luganda": "Engeri ez'enjawulo zikozesebwa aboobuyinza okusomesa abantu ku byobulimi."}
+{"id": "salt-718", "english": "Many homesteads have a vegetable garden.", "luganda": "Amaka mangi galina ennimiro y'enva endiirwa."}
+{"id": "salt-719", "english": "Vegetable growing has been adopted by many people hence increased vegetable oil production.", "luganda": "Abantu bangi bazze mu kulima enva endiirwa ekyongedde ku bungi bwa butto ava mu nva endiirwa."}
+{"id": "salt-720", "english": "Crop protection increases food security.", "luganda": "Okukuuma ebirime kyongera ku bungi bw'emmere."}
+{"id": "salt-721", "english": "Campaigns should be run to advocate for crop growing and protection.", "luganda": "Enteekateeka zirina okukolebwa okulwanirira okulima ebirime n'okubikuuma."}
+{"id": "salt-722", "english": "Vegetable oil production is an example of value addition to agricultural produce.", "luganda": "Okuggya butto mu nva endiirwa kyakulabirako ky'okwongera omutindo ku makungula."}
+{"id": "salt-723", "english": "Crops grown include vegetables.", "luganda": "Ebimera ebirimibwa mulimu enva endiirwa."}
+{"id": "salt-724", "english": "The focus should be put on agricultural development.", "luganda": "Essira lirina kuteekebwa ku kutumbula bya bulimi."}
+{"id": "salt-725", "english": "The nation should be sensitized about the importance of agriculture.", "luganda": "Eggwanga lirina okumanyisibwa ku mugaso gw'okulima."}
+{"id": "salt-726", "english": "Several materials is being shared with farmers to upskill them.", "luganda": "Ebintu eby'enjawulo bigabanibwa n'abalimi okuboogiwaza."}
+{"id": "salt-727", "english": "Farmers participate in legalisation through their cooperatives.", "luganda": "Abalimi beetaba mu kukola amateeka nga bayita mu bibiina byabwe by'obwegassi."}
+{"id": "salt-728", "english": "There is more quality assurance in services purchased by farmers under cooperatives.", "luganda": "Waliwo okweyongera ku mutindo ku bintu ebigulibwa abalimi abali mu bibiina by'obwegassi."}
+{"id": "salt-729", "english": "Farmers receive professional advice through cooperatives.", "luganda": "Abalimi bafuna amagezi ag'ekikugu okuyita mu bibiina by'obwegassi."}
+{"id": "salt-730", "english": "Farmer cooperatives increase the supply of agricultural products.", "luganda": "Ebibiina by'abalimi eby'obwegassi byongera ku muwendo gw'ebyamaguzi ebyobulimi ku katale."}
+{"id": "salt-731", "english": "Farmer cooperatives usually seek collective market for farmers' produce.", "luganda": "Ebibiina by'abalimi eby'obwegassi bitera okunoonyeza awamu akatale k'eby'amaguzi by'abalimi."}
+{"id": "salt-732", "english": "There is a lot of advice about farming that can be got from cooperatives.", "luganda": "Waliwo amagezi mangi ku byobulimi agasobola okufunibwa okuva mu bibiina by'obwegassi."}
+{"id": "salt-733", "english": "It is cheaper for a single farmer to access certain services under a cooperative.", "luganda": "Kya layisi omulimi okufuna obuweereza nga ali mu kibiina ky'obwegassi."}
+{"id": "salt-734", "english": "Farmers should not only think about their local markets.", "luganda": "Abalimi tebalina kulowooza ku katale ka wano kokka."}
+{"id": "salt-735", "english": "It is easy to fund farmers that belong to cooperatives.", "luganda": "Kyangu okuteeka ssente mu balimi abali mu bibiina by'obwegassi."}
+{"id": "salt-736", "english": "Farmers benefit a lot from being part of cooperatives.", "luganda": "Abalimi baganyulwa nnyo mu kubeera mu bibiina by'obwegassi."}
+{"id": "salt-737", "english": "Farmer cooperatives are very instrumental in marketing produce.", "luganda": "Ebibiina by'abalimi eby'obwegassi bya nkiko nnyo mu kulanga ebyamaguzi."}
+{"id": "salt-739", "english": "Entrepreneurial farmers should always add value to their produce.", "luganda": "Abalimi abeetandikirawo emirimu balina okwongera omutindo ku bye balima."}
+{"id": "salt-741", "english": "There is an increase in water access to farmers today.", "luganda": "Waliwo okweyongera mu kufuna amazzi mu balimi."}
+{"id": "salt-742", "english": "There is a need for extra storage facilities of farmer's produce.", "luganda": "Waliwo obwetaavu bw'ebiterekebwamu ebirala ebyo ebiba bikunguddwa."}
+{"id": "salt-743", "english": "Farmers store the extra harvest in granaries.", "luganda": "Abalimi batereka amakungula agafisse mu byagi."}
+{"id": "salt-744", "english": "Outreaches on good agricultural practices will be carried out.", "luganda": "Okulambula okwesigamiziddwa ku nnima ennungi kujja kukolebwa."}
+{"id": "salt-745", "english": "Farmers should consult experts about any challenges in agriculture.", "luganda": "Abalimi balina okwebuuza ku bakugu ku kusoomoozebwa kwonna mu bulimi."}
+{"id": "salt-746", "english": "They should also be advised about the most marketable crops in the local market.", "luganda": "Balina n'okuweebwa amagezi ku birime ebisnga okuba ebyettunzi ku katale ka kuno."}
+{"id": "salt-747", "english": "Farmers need to be advised about plants to grow in given seasons.", "luganda": "Abalimi beetaaga okuweebwa amagezi ku birime eby'okusimba mu sizoni."}
+{"id": "salt-748", "english": "Entrepreneurial skills among farmers help to increase their revenue.", "luganda": "Obukugu bw'okutandikawo bizinensi mu balimi kibayamba okwongera ku nnyingiza yaabwe."}
+{"id": "salt-751", "english": "We need more veterinary doctors in Uganda.", "luganda": "Twetaaga abasawo b'ebisolo abalala mu Uganda."}
+{"id": "salt-752", "english": "There is a need for more funding in agriculture", "luganda": "Waliwo obwetaavu bw'okwongera okuvujjirira ebyobulimi."}
+{"id": "salt-753", "english": "Technology has a role to play in the agricultural sector.", "luganda": "Tekinologiya akola kinene mu byobulimi."}
+{"id": "salt-754", "english": "Some agricultural products are exported as well.", "luganda": "Ebirime ebimu nabyo bitundibwa ebweru w'eggwanga."}
+{"id": "salt-755", "english": "Maize is usually in high demand.", "luganda": "Kasooli atera nnyo okubeera ku katale."}
+{"id": "salt-756", "english": "Farmers carry out mixed farming.", "luganda": "Abalimi balima batobeka."}
+{"id": "salt-757", "english": "Productivity increased with subsidies on agricultural products.", "luganda": "Amakungula geeyongera n'okukendeezebwa kw'emisoso egimu ku byobulimi."}
+{"id": "salt-758", "english": "Different farming techniques could be adopted to increase food production.", "luganda": "Ennima ez'enjawulo zandyettaniddwa okwongera ku bungi bw'emmere."}
+{"id": "salt-761", "english": "They studied agriculture and graduated this year.", "luganda": "Baasoma ebyobulimi ne batikkirwa omwaka guno."}
+{"id": "salt-765", "english": "Government intervention in agriculture can be through farmer cooperatives.", "luganda": "Okwenyigira kwa gavumenti mu byobulimi kusobola okuyita mu bibiina by'abalimi eby'obwegassi."}
+{"id": "salt-766", "english": "Farmer cooperatives can be a marketing base.", "luganda": "Ebibiina by'abalimi eby'obwegassi bisobola okuba entabiro y'akatale."}
+{"id": "salt-767", "english": "Farmers cooperatives also offer financial support to farmers.", "luganda": "Ebibiina by'abalimi eby'obwegassi era biwa abalimi obuyambi bw'ensimbi."}
+{"id": "salt-768", "english": "Cooperatives offer technical support to farmers.", "luganda": "Ebibiina by'obwegassi biwa abalimi amagezi ag'ekikugu."}
+{"id": "salt-770", "english": "Cattle keepers can also form cooperatives.", "luganda": "Abalunzi b'ente basobola okwekolamu ebibiina by'obwegassi."}
+{"id": "salt-771", "english": "Sensitization about different farming practices is ongoing.", "luganda": "Okumanyisibwa ku ngeri ez'okulima n'okulunda ez'enjawulo kugenda mu maaso."}
+{"id": "salt-772", "english": "Farmers should be sensitized about agricultural seasons.", "luganda": "Abalimi balina okumanyisibwa ku sizoni z'okulima."}
+{"id": "salt-773", "english": "Vanilla is a largely grown cash crop.", "luganda": "Vvanira kye kirime ekitundibwa ekisinga okulimbwa."}
+{"id": "salt-774", "english": "Farmers should focus on planting quality seeds for the best harvest.", "luganda": "Abalimi esira balina kulissa ku kusiga nsigo nnungi okufuna amakungula amalungi."}
+{"id": "salt-775", "english": "Farmers should know that they reap what they sow.", "luganda": "Abalimu balina okumanya nti kye basiga kye bakungula."}
+{"id": "salt-783", "english": "Farmers should seek advice on how to prevent animal diseases.", "luganda": "Abalunzi balina okunoonya engeri gye basobola okutangiramu endwadde z'ebisolo."}
+{"id": "salt-794", "english": "Many Ugandans carry practice agriculture.", "luganda": "Bannayuganda bangi balima n'okulunda."}
+{"id": "salt-800", "english": "Awareness of livestock health has been ongoing.", "luganda": "Okumanyisa ku bulamu bw'ebisolo kubadde kugenda mu maaso."}
+{"id": "salt-802", "english": "There are demonstrations of different farming practices tomorrow.", "luganda": "Enkya waliwo okwolesa kw'ennima ez'enjawulo."}
+{"id": "salt-807", "english": "Technology has manifested a lot in efforts to improve the agricultural sector.", "luganda": "Tekinologiya yeeyolekedde nnyo mu kaweefube w'okutumbula ebyobulimi."}
+{"id": "salt-809", "english": "Poultry farming is practised by a good number of people.", "luganda": "Okulunda ebinyonyi kukolebwa abantu abawerako."}
+{"id": "salt-1210", "english": "There is low agricultural output", "luganda": "Amakungula g'abalimi n'abalunzi matono."}
+{"id": "salt-1211", "english": "There is a high demand for coffee", "luganda": "Obwetaavu bw'emmwanyi bungi."}
+{"id": "salt-1271", "english": "All women will be given cows as a way to boost family income.", "luganda": "Abakyala bonna bajja kuweebwa ente ng'engeri y'okutumbula ebyenfuna by'omu maka."}
+{"id": "salt-1302", "english": "We need to help coffee farmers in finding the right market.", "luganda": "Twetaaga okuyambako abalimi b'emmwanyi okufuna akatale akatuufu."}
+{"id": "salt-1350", "english": "We are issuing out fertilizers to the most active farmers.", "luganda": "Tugabira abalimi abasinga okufaayo ebigimusa."}
+{"id": "salt-1358", "english": "Banana wastes are being used in the production of biogas.", "luganda": "Ebikuta by'amatooke bikozesebwa okukola amasannyalaze ga nnakavundira."}
+{"id": "salt-1359", "english": "There is an increase in the growing of bananas in western Uganda.", "luganda": "Okulima amatooke kweyongedde mu bugwanjuba bwa Uganda."}
+{"id": "salt-1361", "english": "New species of bananas have been introduced to ensure continuous productivity.", "luganda": "Ebika by'amatooke ebipya bireeteddwa okusobola okukakasa nti okulima amatooke kusigala kugenda mu maaso."}
+{"id": "salt-1363", "english": "People in urban areas can use small spaces for poultry farming.", "luganda": "Abantu abali mu bibuga basobola okulundira enkoko awafunda."}
+{"id": "salt-1364", "english": "The project will support banana growers to continue with banana production.", "luganda": "Pulojekiti ejja kuyamba abalimi b'amatooke okugenda mu maaso n'okulima amatooke."}
+{"id": "salt-1365", "english": "Farmers have improved on the quality of banana products on the market.", "luganda": "Abalimi bongedde ku mutindo gw'ebintu ebiva mu matooke ebiri ku katale."}
+{"id": "salt-1366", "english": "Commercial agriculture will increase Uganda's exports.", "luganda": "Obulimi bw'ebirime ebitundibwa bujja kwongera ku muwendo gw'ebintu ebitundibwa ebweru w'eggwanga."}
+{"id": "salt-1367", "english": "Every village should have a tractor that can be used by farmers.", "luganda": "Buli kyalo kirina okubeera ne ttulakita abalimi gye basobola okukozesa."}
+{"id": "salt-1368", "english": "Farmers have to be supported to address existing challenges.", "luganda": "Abalimi balina okuyambibwa okusobola okuvvuunuka okusoomoozebwa okuliwo."}
+{"id": "salt-1369", "english": "Youth and women have generated income from banana growing.", "luganda": "Abavubuka n'abakyala bafunye ensimbi mu kulima amatooke."}
+{"id": "salt-1375", "english": "People will be given land and seeds to increase palm oil growing.", "luganda": "Abantu bajja kuweebwa ettaka n'ensigo okusobola okwongera ku bulimi bw'ebinazi."}
+{"id": "salt-1376", "english": "The local processors will provide a market for the palm oil farmers.", "luganda": "Amakolero ga wano gajja kuwa abalimi b'ebinazi akatale."}
+{"id": "salt-1380", "english": "The ministry will distribute palm oil seeds to the farmers.", "luganda": "Minisitule ejja kugabira abalimi ensigo z'ebinazi."}
+{"id": "salt-1383", "english": "The minister showed the president the progress in the Agricultural sector.", "luganda": "Minisita yalaze pulezidenti ebituukiddwako mu byobulimi."}
+{"id": "salt-1384", "english": "Every farmer should rear animals in addition to growing crops.", "luganda": "Buli mulimi alina okulunda ebisolo okwongereza ku kulima ebirime."}
+{"id": "salt-1387", "english": "Farmers need help to reach certain markets.", "luganda": "Abalimi beetaaga obuyambi okutuuka ku butale obumu"}
+{"id": "salt-1394", "english": "Every farmer can be able to test their own milk for marketing purposes.", "luganda": "Buli mulimu asobola okwekeberera amata ge nga tannagatunda."}
+{"id": "salt-1395", "english": "Farmers will be able to preserve milk and prevent contamination.", "luganda": "Abalimi bajja kusobola okutereka obulungi amata n'okugakuuma obutayonooneka."}
+{"id": "salt-1396", "english": "Farmers were able to learn how to produce quality milk and how to preserve it.", "luganda": "Abalimi baasobola okuyiga engeri y'okufulumyamu amata agali ku mutindo n'engeri y'okugakuumamu."}
+{"id": "salt-1397", "english": "It will help farmers with milk products to access the international market.", "luganda": "Kijja kuyamba abalimi abalina ebintu ebikolebwa mu mata okufuna akatale k'ensi yonna."}
+{"id": "salt-1398", "english": "The dairy farmers will now have access to mobile laboratories.", "luganda": "Abalunzi b'ente kati bajja kusobola okufuna amakeberero agatambuzibwa."}
+{"id": "salt-1400", "english": "Agriculture has developed with the introduction of new equipment and dairy processors.", "luganda": "Ebyobulimi n'obulunzi bikulaakulanye nnyo olw'okujja kw'ebikozesebwa ebipya n'ebikozesebwa mu kulongoosa amata."}
+{"id": "salt-1401", "english": "The Dairy development authority has spearheaded milk production, processing and supply.", "luganda": "Ekitingole kya Dairy Development Authority kiwomye omutwe mu kufulumya amata, okugalongoosa n'okugasaasaanya."}
+{"id": "salt-1402", "english": "One of the government's priority is to provide agricultural equipment to the farmers.", "luganda": "Ekimu ku gavumenti by'ekulembezza kwe kuwa abalimi ebyeyambisibwa mu kulima."}
+{"id": "salt-1403", "english": "More and more farmers will acquire better and improved services throughout the country.", "luganda": "Abalimi bangi nnyo okwetooloola eggwanga bajja kweyongera okufuna empeereza ennungi."}
+{"id": "salt-1404", "english": "Farmers were equipped with relevant knowledge to conduct activities in a profitable manner.", "luganda": "Abalimi baaweereddwa amagezi ku nzirukanya y'emirimu mu ngeri ewa amagoba."}
+{"id": "salt-1405", "english": "Farmers in Lira were trained to manage and control crop pests and diseases.", "luganda": "Abalimi mu Lira baatendekebwa ku kuziyiza n'okutangira ebiwuka ebyonoona ebimera n'endwadde."}
+{"id": "salt-1406", "english": "Farmers need better roads to transport their goods to the markets.", "luganda": "Abalimi beetaaga enguudo ennungi okutambuza ebyamaguzi byabwe okubitwala mu butale."}
+{"id": "salt-1407", "english": "Farmers need to target both local and international markets.", "luganda": "Abalimi beetaaga okuluubirira abutale obw'awaka n'obwensi yonna."}
+{"id": "salt-1408", "english": "Farmers acquired knowledge about good and bad soils.", "luganda": "Abalimi baafuna amagezi ku ttaka eddungi n'ebbi."}
+{"id": "salt-1409", "english": "The people of Northern Uganda have increased their participation in Agriculture.", "luganda": "Abantu b'omu bukiikakkono bwa Uganda beeyongedde okwenyigira mu bulimi n'obulunzi.."}
+{"id": "salt-1410", "english": "The factory has enhanced agricultural productivity by providing farmers with fertilisers.", "luganda": "Ekkolero lyongedde ku byobulimi nga liwa abalimi ebigimusa."}
+{"id": "salt-1411", "english": "Natural fertilizers are better than artificial fertilizers.", "luganda": "Ebigimusa by'obutonde bisinga ebikolerere."}
+{"id": "salt-1412", "english": "Farmers have to improve soil fertility in order to have a better harvest.", "luganda": "Abalimi balina okwongera ku bugimu bw'ettaka okusobola okufuna amakungula amalungi."}
+{"id": "salt-1413", "english": "Improved seed varieties increase good quality output and guarantee better agricultural exports.", "luganda": "Ensigo ennongooseemu z'ongera ku mutindo gw'ebirime ebikungulwa wamu n'ebirime ebitundibwa ebweru w'eggwanga."}
+{"id": "salt-1414", "english": "It's important for every farmer to understand market prices.", "luganda": "Kya mugaso buli mulimi okutegeera emiwendo gy'ebintu mu katale."}
+{"id": "salt-1415", "english": "Uganda's weather is very good for agriculture.", "luganda": "Embeera y'obudde ya Uganda nnungi nnyo ku byobulimi."}
+{"id": "salt-1416", "english": "Ugandans need improved seed varieties for better output.", "luganda": "Bannayuganda beetaaga ebika by'ensigo ebirongooseemu okusobola okufuna amakungula amalungi."}
+{"id": "salt-1420", "english": "Isingiro District is improving its agricultural markets.", "luganda": "Disitulikiti y'e Isingiro eyongera ku butale bwayo obw'ebyobulimi."}
+{"id": "salt-1421", "english": "Farmer groups should be introduced in every district.", "luganda": "Ebibiina by'abalimi birina okutandikibwawo mu buli disitulikiti."}
+{"id": "salt-1441", "english": "The project emphasizes the quality of agricultural output and the need to address challenges.", "luganda": "Pulojekiti essira eriteeka ku mutindo gw'ebikungulwa n'obwetaavu bw'okumalawo ebisoomoozo."}
+{"id": "salt-1443", "english": "The project aims at improving the income levels of people through improving agricultural production.", "luganda": "Puloojekiti eruubirira kutumbula nnyingiza z'abantu ng'eyita mu kwongera ku makungula."}
+{"id": "salt-1446", "english": "We have received funds to support agriculture projects.", "luganda": "Tufunye ssente okuvujjirira pulojekiti z'obulimi."}
+{"id": "salt-1451", "english": "The Ministry involved stakeholders to discuss the way forward for agriculture.", "luganda": "Minisitule yeebuuzizza ku be kikwatako ku kutema empenda ku ky'okuzzaako mu bulimi."}
+{"id": "salt-1452", "english": "Data collected looks at how farmers conduct activities.", "luganda": "Ebiwe ebikungaanyizibwa bitunuulira engeri abalimi gye bakolamu emirimu."}
+{"id": "salt-1456", "english": "Farmers are planting improved seed varieties.", "luganda": "Abalimi basiga ensigo ennongooseemu ez'enjawulo."}
+{"id": "salt-1457", "english": "Farmers are producing quality grain output.", "luganda": "Abalimi bafulumya emmere y'empeke eri ku mutindo."}
+{"id": "salt-1761", "english": "Sanitary towels are being made out of sugarcane residues in Uganda.", "luganda": "Ppamba w'ekikyala akolebwa mu bisigalira by'ebikajjo wano mu Uganda."}
+{"id": "salt-1790", "english": "Government has decided to support farmers in the northern part of Uganda.", "luganda": "Gavumenti esazeewo okuyambako abalimi mu bitundu by'obukiikakkono bwa Uganda."}
+{"id": "salt-1915", "english": "Farmers are expected to get high profits from their sales.", "luganda": "Abalimi basuubirwa okufuna amagoba mangi mu bye batunda."}
+{"id": "salt-1981", "english": "This is the only way of reaching out to farmers in those areas.", "luganda": "Eno y'engeri yokka ey'okutuuka ku balimi mu bitundu ebyo."}
+{"id": "salt-1982", "english": "Different means of communication are used to educate farmers about pest outbreaks.", "luganda": "Empuliziganya ez'enjawulo zikozeseddwa okusomesa abalimi ku kubalukawo kw'ebiwuka."}
+{"id": "salt-1983", "english": "There is an outbreak of maize destroying pest in that district.", "luganda": "Waliwo okubalukawo kw'ekiwuka ekyonoona kasooli mu disitulikiti eyo."}
+{"id": "salt-1984", "english": "Fake insecticides are flooding the market these days.", "luganda": "Eddagala ly'ebiwuka lingi ku katale ennaku zino."}
+{"id": "salt-1987", "english": "Rural farmers have not adopted irrigation during dry seasons.", "luganda": "Abalimi b'omu byalo tebettanidde kufukirira mu biseera by'ekyeya."}
+{"id": "salt-1988", "english": "Watering supports crops to grow during the dry season.", "luganda": "Okufukirira kuyamba ebimera okukula mu biseera by'ekyeya."}
+{"id": "salt-1990", "english": "Farm schools have been set up to support the agricultural sector.", "luganda": "Amasomero g'ebyobulimi gagguddwawo okuyambako okutumbula ebyobulimi."}
+{"id": "salt-1993", "english": "The organization has given us disease-resistant cassava stems.", "luganda": "Ekitingole kituwadde emiti gya muwogo egitalumbibwa ndwadde."}
+{"id": "salt-1994", "english": "Not every pesticide should be used to spray ticks.", "luganda": "Si buli ddagala nti lirina okukozesebwa okufuuyira enkwa."}
+{"id": "salt-1995", "english": "All farmers should spray their cattle to fight off ticks.", "luganda": "Abalunzi bonna balina okufuuyira ente zaabwe okusobola okulwanyisa enkwa."}
+{"id": "salt-1997", "english": "Veterinary officers have supported animal keepers across the nation.", "luganda": "Abasawo b'ebisolo bayambye abalunzi okwetooloola eggwanga lyonna."}
+{"id": "salt-1999", "english": "They have engaged farmers to help them learn when to carry out spraying.", "luganda": "Beetabizzaamu abalimi okubayamba okuyiga ddi lwe balina okufuuyira."}
+{"id": "salt-2000", "english": "Coffee is one of the major cash crops in Uganda.", "luganda": "Emmwanyi kimu ku birime eby'okutunda ebisinga mu Uganda."}
+{"id": "salt-2048", "english": "Refugee agricultural projects ensure that these communities can now feed themselves", "luganda": "Polojekiti z'abanoonyiboobubudamu ez'ebyobulimi zigenderera okulaba nga ebitundu bino kati bisobola okwerabirira."}
+{"id": "salt-2066", "english": "Some guns obtained illegally come from cattle rustlers in Karamoja region", "luganda": "Emmundu ezimu ezaafunibwa mu bumebyi bw'amateeka zaava ku banyazi b'ente mu kitundu ky'e Karamoja"}
+{"id": "salt-2076", "english": "Cultural leaders should sensitize their communities to take part in commercial Agriculture", "luganda": "Abakulembeeze b'ennono balina okusomesa abantu baabwe okwenyigira mu bulimi obuvaamu ensimbi."}
+{"id": "salt-2199", "english": "The people in the area have participated in agricultural activities.", "luganda": "Abantu mu kitundu beetabye mu mirimu gy'obulimi n'obulunzi."}
+{"id": "salt-2200", "english": "The farmers get poor quality seed varieties.", "luganda": "Abalimi bafuna ebika by'ensigo ebitatuukanye na mutindo."}
+{"id": "salt-2201", "english": "Fifty per cent of seeds sold on the Ugandan market are counterfeit.", "luganda": "Ebitundu ataano ku buli kikumi eby'ensigo etundibwa ku katale ka Uganda tebituukanye na mutindo."}
+{"id": "salt-2202", "english": "Many farmers in the same region bought the fake seeds.", "luganda": "Abalimi bangi mu kitundu kye kimu baagula ensigo embi."}
+{"id": "salt-2203", "english": "The two-day workshop was organized to train farmers about the fake seeds.", "luganda": "Olukungaana olw'ennaku ebbiri lwateekebwateekebwa okubangula abalimi ku nsigo etatuukanye na mutindo."}
+{"id": "salt-2207", "english": "Farmers have a right to participate in decision making.", "luganda": "Abalimi balina eddembe okwetaba mu kukola okusalawo."}
+{"id": "salt-2208", "english": "Through the training, farmers got to know their rights.", "luganda": "Abalimi baamanya eddembe lyabwe okuyita mu kutendekebwa."}
+{"id": "salt-2209", "english": "Farmers were educated about the fake seeds and their challenges.", "luganda": "Abalimi baasomeseddwa ku nsigo embi n'ebisomooza byazo."}
+{"id": "salt-2210", "english": "The farmers did not know that they also have their rights.", "luganda": "Abalimi baali tebamanyi nti nabo balina eddembe lyabwe."}
+{"id": "salt-2211", "english": "They have been informed about where to get good quality seeds.", "luganda": "Bategeezeddwa wa gye balina okuggya ensigo ennungi."}
+{"id": "salt-2212", "english": "The district leaders taught the farmers their rights and what to follow.", "luganda": "Abakulembeze ba disitulikiti baasomesa abalimi ku buvanaanyizibwa bwabwe ne bye balina okugoberera."}
+{"id": "salt-2214", "english": "Many groups have come up to teach farmers about the fake seeds on the market.", "luganda": "Ebibinja bingi bizze okusomesa abalimi ku nsigo etatuukanye na mutindo eri ku katale."}
+{"id": "salt-2215", "english": "Fake seeds affect farm productivity.", "luganda": "Ensigo etatuukaanye na mutindo ekosa ebiva mu kulima."}
+{"id": "salt-2216", "english": "They sell seeds to farmers that promise high yields but fail to germinate at all.", "luganda": "Baguza abalimi ensigo nga basuubiza okuvaamu amakungula amangi naye egaana okumerera ddala."}
+{"id": "salt-2217", "english": "Fake seeds lead to low productivity thus keeping farmers in poverty.", "luganda": "Ensigo etatuukaanye na mutindo evaamu amakungula matono ekiviirako okukuumira abalimi mu bwavu."}
+{"id": "salt-2218", "english": "Village elders urged the farmers not to plant the seeds.", "luganda": "Abakulu ku kyalo baasaba abalimi obutasimba nsigo."}
+{"id": "salt-2278", "english": "Beekeeping is a potential source income for farmers.", "luganda": "Okulunda enjuki nsibuko ya nsimbi ennungi eri abalimi."}
+{"id": "salt-2279", "english": "They have not got enough beekeeping training.", "luganda": "Tebafunye kutendekebwa kumala ku kulunda enjuki."}
+{"id": "salt-2280", "english": "He wanted to get more training in beekeeping.", "luganda": "Yayagala okufuna okutendekebwa okulala mu kulunda enjuki."}
+{"id": "salt-2282", "english": "My brother has benefited a lot from using modern beehive.", "luganda": "Muganda wange aganyuddwa nnyo mu ku kozesa emizinga gy'enjuki egy'omulembe."}
+{"id": "salt-2286", "english": "Teams were formed to help in sensitizing beekeeping in the community.", "luganda": "Ttiimu zaatondebwawo okuyamba mu kusomesa abantu mu kitundu ku kulunda enjuki."}
+{"id": "salt-2287", "english": "It doesn't require a lot of capital to begin beekeeping.", "luganda": "Tekyetaagisa nsimbi nnyingi nnyo okutandika okulunda enjuki."}
+{"id": "salt-2289", "english": "Record keeping is essential in farming.", "luganda": "Okukuuma ebiwandiiko kya makulu nnyo mu bulimi."}
+{"id": "salt-2291", "english": "Farming is also a source of income for refugees.", "luganda": "Obulimi nayo nsibuko ya ssente eri abanoonyiboobubudamu."}
+{"id": "salt-2295", "english": "During dry season crops dry up.", "luganda": "Mu sizoni y'omusana ebirime bikala."}
+{"id": "salt-2297", "english": "Seedlings should be brought at the beginning of the wet season.", "luganda": "Endokwa zirina okuleetebwa ku ntandikwa ya sizoni y'enkuba."}
+{"id": "salt-2450", "english": "Engaging in agriculture assures a steady food supply to teachers' families.", "luganda": "Okwenyigira mu bulimirunzi kikakasa okubawo kw'emmere eri amaka g'abasomesa."}
+{"id": "salt-2643", "english": "Agriculture is mostly practised on land.", "luganda": "Obulimi n'obulunzi bisinga kukolebwa ku lukalu."}
+{"id": "salt-2657", "english": "When farmers' products are ready, they are harvested.", "luganda": "Ebintu by'abalimi bwe bikula, bikungulwa."}
+{"id": "salt-2713", "english": "The parliamentarian has sensitized people to engage in agricultural activities.", "luganda": "Omubaka wa paalamenti akubirizza abantu okwenyigira mu bulimi."}
+{"id": "salt-2953", "english": "Many people are now involving children in farming.", "luganda": "Abantu bangi kati bayingizza abaana mu bulimi."}
+{"id": "salt-2954", "english": "After schools closed, children engaged in farming, and selling of food.", "luganda": "Oluvannyuma lw'amasomero okuggalwa, abayizi beenyigira mu bulimirunzi n'okutunda emmere."}
+{"id": "salt-2963", "english": "After schools closed, children engaged in farming, and selling of food", "luganda": "Oluvannyuma lw'amasomero okuggalwa, abaana beenyigira mu kulima n'okutunda emmere"}
+{"id": "salt-2975", "english": "Improving agriculture is one of the things the government is focusing on", "luganda": "Okwongela ku mutindo gw'ebyobulimirunzi ky'ekimu ku bintu gavumenti by'etaddeko essira"}
+{"id": "salt-3124", "english": "Cotton and threads are some of the materials used in making reusable pads.", "luganda": "Pamba n'obuwuzi by'ebimu ku bikozesebwa mu kukola obuwero bw'ekikyala obukozesebwa emirundi."}
+{"id": "salt-3146", "english": "Farmers are more in rural areas than in the towns.", "luganda": "Abalimi bali nnyo mu byalo okusinga mu bibuga."}
+{"id": "salt-3148", "english": "Given the current rainy season, only farmers are the beneficiaries of it.", "luganda": "Mu kino ekiseera ky'enkuba balimi bokka be bakifunyemu."}
+{"id": "salt-3149", "english": "Fertile land is very good for crop growing.", "luganda": "Etakka egimu ddungi okusimbamu ebimera."}
+{"id": "salt-3154", "english": "Cassava is one of the foods I enjoy most.", "luganda": "Muwogo y'emu ku mmere gye mpomerwa ennyo."}
+{"id": "salt-3155", "english": "Farmers are encouraged to create diversity in their activities.", "luganda": "Abalimi bakubirizibwa okukola ebintu eby'enjawulo mu mirimu gyabwe."}
+{"id": "salt-3160", "english": "Farmers have hope in their farm produce.", "luganda": "Abalimirunzi balina essuubi mu bye bafulumya."}
+{"id": "salt-3161", "english": "Farmers with a common interest form groups.", "luganda": "Abalimi abafaananya ebyetaago bakola ebibiina."}
+{"id": "salt-3166", "english": "Farmers did not register because they were not interested.", "luganda": "Abalimirunzi tebewandiisa kubanga baali tebagaala."}
+{"id": "salt-3167", "english": "Cassava can be used to make cassava flour.", "luganda": "Muwogo asobola okukozesebwa okukola obuwunga bwa mawogo."}
+{"id": "salt-3207", "english": "My cow gave birth today.", "luganda": "Ente yange yazadde leero."}
+{"id": "salt-3241", "english": "Many people practice agriculture in Uganda.", "luganda": "Abantu bangi bakola gwa bulimi na bulunzi mu Uganda."}
+{"id": "salt-3309", "english": "Educational institutions are putting in efforts to boost business and agriculture in schools.", "luganda": "Amatendekero g'ebyenjigiriza gateekamu amaanyi okutumbula ebyobusuubuzi n'obulimi mu masomero."}
+{"id": "salt-3401", "english": "Farmers should be careful about what their animals eat in the dry season.", "luganda": "Abalimi balina okubeera abeegendereza ku ki ebisolo byabwe kye birya mu kiseera ky'ekyeeya."}
+{"id": "salt-3403", "english": "There is a shortage of pasture for the cattle during the dry season.", "luganda": "Waliwo ebbula ly'omuddo gw'ente mu kiseera ky'ekyeya."}
+{"id": "salt-3404", "english": "During the dry season, it is expensive to feed livestock.", "luganda": "Mu biseera by'ekyeya kya buseere okuliisa ebisolo."}
+{"id": "salt-3415", "english": "The government has provided income to the refugees to engage in Agricultural production.", "luganda": "Gavumenti ewadde abanoonyiboobubudamu ensimbi okwenyigira mu byobulimi."}
+{"id": "salt-3419", "english": "Government has provided refugees with beans and cassava seeds to engage in Agricultural production.", "luganda": "Gavumenti ewadde abanoonyiboobubudamu ensigo z'ebijanjalo ne mawongo okwenyigira mu byobulimi."}
+{"id": "salt-3420", "english": "Farmers have been equipped with skills and knowledge to manage farming activities.", "luganda": "Abalimi baweereddwa obukugu n'amagezi mu kukwasaganya emirimu gy'obulimi."}
+{"id": "salt-3421", "english": "The Ministry of Agriculture will verify and supply planting materials.", "luganda": "Minisitule y'eby'obulimi n'obulunzi ejja kukakasa n'okugaba ebikozesebwa mu kusimba."}
+{"id": "salt-3424", "english": "Government has provided funds to support refugee farmers and vocational skills for the refugees.", "luganda": "Gavumenti ewaddeyo ensimbi okuyamba abanoonyiboobubudamu abalimirunda n'obukugu mu by'emikono eby'abanoonyiboobubudamu."}
+{"id": "salt-3426", "english": "The ministry of agriculture should provide refugees with the best seed varieties.", "luganda": "Minisitule y'ebyobulimi n'obulunzi eteekeddwa okuwa abanoonyiboobubudamu ensigo ez'enjawulo ennungi."}
+{"id": "salt-3427", "english": "The refugees should engage in agriculture to get something to eat.", "luganda": "Abanoonyiboobubudamu bateekeddwa okwenyigira mu bulimi n'obulunzi okufuna eky'okulya."}
+{"id": "salt-3428", "english": "The government has provided ten kilograms of maize to each person.", "luganda": "Gavumenti ewadde buli muntu kilo kkumi eza kasooli."}
+{"id": "salt-3432", "english": "The government needs to provide enough water for domestic use and agricultural purposes.", "luganda": "Gavumenti yetaaga okuwa amazzi agamala okukozesebwa awaka ne mu nsonga z'obulimi n'obulunzi"}
+{"id": "salt-3433", "english": "The government will provide farmers with drought-resistant crops.", "luganda": "Gvaumenti ejja kuwa abalimi ebirime ebitakosebwa kyeeya."}
+{"id": "salt-3987", "english": "Bees stay in beehives.", "luganda": "Enjuki zibeera mu mizinga."}
+{"id": "salt-4020", "english": "Farmer groups will benefit from the donations.", "luganda": "Ebibiina by'abalimi bijja kuganyulwa mu buyambi."}
+{"id": "salt-4021", "english": "The farmer groups will receive agricultural support.", "luganda": "Ebibiina by'abalimi bijja kufuna obuyambi bw'obulimi."}
+{"id": "salt-4023", "english": "The refugees will receive rice.", "luganda": "Abanoonyiboobubudamu bajja kufuna omuceere."}
+{"id": "salt-4117", "english": "The member of parliament donated a tonne of maize.", "luganda": "Omubaka wa paalamenti yawaddeyo kilo lukumi ez'akasooli."}
+{"id": "salt-4118", "english": "They also donated hoes and maize seeds.", "luganda": "Era baagabye enkumbi n'ensigo za kasooli."}
+{"id": "salt-4119", "english": "The seeds were handed directly to the farmers.", "luganda": "Ensigo zawereddwa abalimu buterevu."}
+{"id": "salt-4128", "english": "Some leaders donated farm seeds and materials.", "luganda": "Abakulembezze abamu baagabye ensigo ez'okusiga n'ebikozesebwa."}
+{"id": "salt-4144", "english": "Refugees get involved in animal grazing and cross-border farming.", "luganda": "Abanoonyiboobubudamu beenyigira mu kulunda ensolo n'okulima okusukka nsalo."}
+{"id": "salt-4160", "english": "The donations received will be used to purchase agricultural products.", "luganda": "Obuyambi obwafunibwa bujja kukozesebwa okugula ebiva mu bulimi ne mu bulunzi."}
+{"id": "salt-4163", "english": "The team should receive agricultural produce from members of parliament.", "luganda": "Ttiimu erina okufuna ebirime okuva mu babaka ba paalamenti."}
+{"id": "salt-4444", "english": "Veterinary relates to the treatment of farm and domestic animals.", "luganda": "Okulabirira obulamu bw'ebisolo kikwatagana ku kujjanjaba ebisolo by'omu faamu n'ebyewaka."}
+{"id": "salt-4446", "english": "Planting seeds is one way of preserving the environment.", "luganda": "Okusimba ensigo yemu ku ngeri ey'okukuuma obutonde bw'ensi."}
+{"id": "salt-4448", "english": "The veterinary association is comprised of veterinary doctors.", "luganda": "Ekibiina ky'abalabirira obulamu bw'ebisolo kibeeramu abasawo b'ebisolo."}
+{"id": "salt-4453", "english": "The veterinary office shall be responsible for treating all animals in the village.", "luganda": "Woofiisi y'abasawo b'ebisolo ejja kuvunaanyizibwa ku kujjanjaba ensolo zonna ku kyalo."}
+{"id": "salt-4803", "english": "Farmers' groups will be exempted from paying taxes.", "luganda": "Ebibiina by'abalimi bijja kusonyiyibwa emisolo."}
+{"id": "salt-4913", "english": "Beekeeping is a profitable business in Uganda.", "luganda": "Okulunda enjuki bizinensi erimu ssente mu Uganda."}
+{"id": "salt-5075", "english": "Many women grow vegetables.", "luganda": "Abakyala bangi balima enva endiirwa."}
+{"id": "salt-5081", "english": "Plants should be irrigated.", "luganda": "Ebirime birina okufukirirwa."}
+{"id": "salt-5096", "english": "People are investigating a lot in agriculture.", "luganda": "Abantu bateeka ssente nnyingi mu byobulimi n'obulunzi."}
+{"id": "salt-5097", "english": "People are practising mixed farming.", "luganda": "Abantu bajjumbidde ennima entabiikirize."}
+{"id": "salt-5098", "english": "Coffee is grown across the country.", "luganda": "Emmwanyi zirimibwa okwetooloola eggwanga lyonna."}
+{"id": "salt-5100", "english": "Different initiatives have been made to promote agriculture.", "luganda": "Empenda ez'enjawulo zitemeddwa okutumbula byobulimi n'obulunzi."}
+{"id": "salt-5103", "english": "People with money engage in agricultural activities.", "luganda": "Abantu abalina ssente beenyigira mu byobulimi ."}
+{"id": "salt-5104", "english": "The government has provided seeds to the farmers.", "luganda": "Gavumenti ewadde abalimi ensigo ."}
+{"id": "salt-5105", "english": "The ministry should ensure a ready market for agricultural produce.", "luganda": "Minisitule erina okunoonya akatale k'ebikungulibwa."}
+{"id": "salt-5106", "english": "Some farmers should specialise in crops while others in animals.", "luganda": "Abalimi abamu balina kwemalira ku birime ate abalala mu bisolo ."}
+{"id": "salt-5107", "english": "The district should effectively plan for agricultural activities in the area.", "luganda": "Disitulikiti erina okuteekerateekera obulungi ebyobulimi mu kitundu ."}
+{"id": "salt-5108", "english": "The district needs farmers who can plant cassava.", "luganda": "Disitulikiti yeetaaga abalimi abasobola okusimba mawogo."}
+{"id": "salt-5109", "english": "Farmers should work together to improve productivity.", "luganda": "Abalimi balina okukolera awamu okwongera ku bikungulibwa."}
+{"id": "salt-5112", "english": "The ministry has divided the farmers into maize, coffee, rice and cassava growers.", "luganda": "Minisitule egabanyizzaamu abalimi mu ba kasooli, emmwanyi, omuceere ne muwogo."}
+{"id": "salt-5191", "english": "Refugees have been able to engage in agricultural activities despite the existing challenges.", "luganda": "Abanoonyiboobubudamu basobodde okwenyigira mu byobulimi newankubadde waliwo ebibasoomooza."}
+{"id": "salt-5193", "english": "The government will provide skills to refugee girls and agricultural equipment to refugee farmers.", "luganda": "Gavumenti ejja kuwa abawala abanoonyiboobubudamu obukugu n'ebikozesebwa mu kulima eri abanoonyiboobubudamu abalimi."}
+{"id": "salt-5236", "english": "His office was responsible for supplying leguminous seeds to groups in the community.", "luganda": "Woofiisi ye ye yali evunaanyizibwa ku kubunyisa ensigo z'empeke eri ebibinja mu kitundu."}
+{"id": "salt-5239", "english": "The beehive suppliers complained that they had not been paid.", "luganda": "Abatunzi b'emizinga gy'enjuki beemulugunyizza nti tebannasasulwa."}
+{"id": "salt-5241", "english": "Some of the villages never received the seeds, yet they made payments.", "luganda": "Ebyalo ebimu tebyafuna nsigo ate nga byasasula."}
+{"id": "salt-5261", "english": "Farming is very profitable in rural areas.", "luganda": "Obulimi bulimu nnyo amagoba mu byalo."}
+{"id": "salt-5636", "english": "Many people have resorted to farming.", "luganda": "Abantu bangi bazze mu kulima."}
+{"id": "salt-5751", "english": "The stream had consistent waters which were even used for irrigation purposes.", "luganda": "Omugga gwalina amazzi lubeerera agaakozesebwa ne mu kufukirira ebirime."}
+{"id": "salt-5768", "english": "People are now engaging in agricultural activities.", "luganda": "Abantu kati benyigidde mu bulimi."}
+{"id": "salt-6002", "english": "Tobacco cultivation causes deforestation.", "luganda": "Okulima taaba kuleetera okusanyaawo ebibira."}
+{"id": "salt-6005", "english": "The district is at risk of soil erosion and degradation.", "luganda": "Disitulikiti eri ku bunkenke bw'okulukuta kw'ettaka n'okusanawo."}
+{"id": "salt-6007", "english": "Land used for growing eucalyptus trees can be used for growing food crops.", "luganda": "Ettaka eririmibwako kalittunsi lisobola okurimibwako ebirime."}
+{"id": "salt-6054", "english": "Growing crops on a large scale are more profitable.", "luganda": "Okulimira awanene kuliko amagoba mangi."}
+{"id": "salt-6079", "english": "It is a source of income to the farmers who sell tobacco leaves.", "luganda": "Nsibuko ya nyingiza eri abalimi abatunda ebikooka bya taaba."}
+{"id": "salt-6085", "english": "The vegetable garden is a source of income to the family.", "luganda": "Ennimiro y'enva endiirwa nsibuko ya ssente ewaka."}
+{"id": "salt-6087", "english": "They also grow crops for home consumption.", "luganda": "Nabo basimba mmere yakulya."}
+{"id": "salt-6095", "english": "They lack the skills and knowledge of vegetable growing.", "luganda": "Babulamu obukugu n'amagezi mu kulima enva endiirwa."}
+{"id": "salt-6096", "english": "You can make a vegetable garden on a small piece of land.", "luganda": "Osobola okola ennimiro y'enva endirwa ku kataka akatono."}
+{"id": "salt-6097", "english": "He wants to extend his garden and grow more vegetables.", "luganda": "Ayagala kugaziya nnimiro ye kulimako bivaavava birala."}
+{"id": "salt-6098", "english": "Farmers are trained on how to have productive gardens.", "luganda": "Abalimi batendekebwa ku ngeri y'okubeeramu n'ennimiro ezeyagaza."}
+{"id": "salt-6100", "english": "Vegetables are easily grown even on a small piece of land.", "luganda": "Ebivaavava byangu byakulima ne ku kataka akatono."}
+{"id": "salt-6250", "english": "The project will enhance agricultural productivity.", "luganda": "Pulojekiti ejja kwongera ku makungula mu byobulimi."}
+{"id": "salt-6520", "english": "Soil erosion decreases soil fertility.", "luganda": "Okukulugguka kw'ettaka kukeendeeza obugimu bw'ettaka."}
+{"id": "salt-6521", "english": "The community is encouraged to plant trees on unused farmland.", "luganda": "Abantu bakubirizibwa okusimba emiti ku ttaka eritakozesebwa."}
+{"id": "salt-6524", "english": "The tree seedlings were distributed among two secondary schools.", "luganda": "Endokwa z'emiti zaagabiddwa mu masomero ga sekendule."}
+{"id": "salt-6552", "english": "The northern part of Uganda has a strong culture in cattle rearing.", "luganda": "Ekitundu ky'obukiikakkono kya Uganda kirunda nnyo ente."}
+{"id": "salt-6613", "english": "Fish farming is the rearing of fish in ponds, tanks and more.", "luganda": "Okulunda ebyennyanja kwe kulundira ebyennyanja mu bidiba, ttanka n'ebirala."}
+{"id": "salt-6614", "english": "Fish farming is carried out for commercial purposes.", "luganda": "Okulunda ebyennyanja kukolebwa kufunamu nsimbi."}
+{"id": "salt-6621", "english": "Crop growing is carried out on land.", "luganda": "Okulima ebirime kukolebwa ku ttaka."}
+{"id": "salt-6622", "english": "Agriculture can be done on a small scale.", "luganda": "Okulima n'okulunda bisobola okukolebwa mu kifo ekitono."}
+{"id": "salt-6848", "english": "More funding should be given to beekeepers to grow their businesses.", "luganda": "Obuvujjirizi obulala bulina okweweebwa abalunzi b'enjuki okukulaakulanya bizinensi zaabwe."}
+{"id": "salt-6850", "english": "Middlemen in the honey business earn more than the farmers.", "luganda": "Bakayungirizi mu bizinensi y'omubisi gw'enjuki bafuna nnyo okusinga abalimi."}
+{"id": "salt-6851", "english": "Beekeepers need to be equipped with more skills to grow business.", "luganda": "Abalunzi b'enjuki beetaaga okuweebwa n'obukodyo obulala okukulaakulanya bizinensi."}
+{"id": "salt-6855", "english": "Beekeeping is not hard but profitable.", "luganda": "Okulunda enjuki si kizibu naye kiriko amagoba."}
+{"id": "salt-6856", "english": "Better quality of the honey will enable farmers to export their produce.", "luganda": "Omutindo gw'omubisi gw'enjuko omulungi gujja kuyamba abalunzi okutunda bye bafulumizza ebweru w'eggwanga."}
+{"id": "salt-6857", "english": "Beekeepers should be taught on how to market their honey.", "luganda": "Abalunzi b'enjuki balina okusomesebwa ku ngeri y'okutundamu omubisi gwabwe."}
+{"id": "salt-6858", "english": "Commercial agriculture is one way of alleviating people from poverty.", "luganda": "Obulimi n'obulunzi eby'ensimbi y'emu ku ngeri y'okuggya abantu mu bwavu."}
+{"id": "salt-6860", "english": "Beekeepers should form a saving society to raise capital for members.", "luganda": "Abalunzi b'enjuki balina okutandikawo ekibiina ekitereka ensimbi okukungaanyiza bammemba ssente z'entandikwa."}
+{"id": "salt-6893", "english": "Members of a student association can take part in agriculture.", "luganda": "Bammemba b'ekibiina ekigatta abayizi basobola okwenyigira mu bulimi n'obulunzi"}
+{"id": "salt-7037", "english": "Church communities should engage in developmental projects such as piggery", "luganda": "Ebibiina mu makanisa birina okwenyigira mu pulojekiti ezikulaakulanya nga ey'okulunda embizzi."}
+{"id": "salt-7042", "english": "People should donate land for church projects such as agriculture", "luganda": "Abantu balina okuwaayo ettaka eri pulojekiti z'ekkanisa ng'obulimi n'obulunzi"}
+{"id": "salt-7090", "english": "Agricultural projects such as piggery have proved to be beneficial to communities.", "luganda": "Pulojekiti z'obulimi nga okulunda embizzi zoolese nti za muganyulo eri ebitundu."}
+{"id": "salt-7096", "english": "Demonstration farms have proven to be important for agricultural research.", "luganda": "Ennimiro eziyigirizibwako zoolese nti za mugaso mu kunoonyere za ku byobulimi."}
+{"id": "salt-7097", "english": "More funds should be allocated to Agricultural research to ensure food security.", "luganda": "Obuyambi obusinga bulina kuteekebwa mu kunoonyereza ku byobulima okusobola okulaba nti waliwo emmere emala."}
+{"id": "salt-7211", "english": "Cattle keepers rear cattle.", "luganda": "Abalaalo balunda ente."}
+{"id": "salt-7336", "english": "It is a potential source of income to farmers.", "luganda": "Nsibuko ya bya nyingiza eri abalimi."}
+{"id": "salt-7337", "english": "People never looked at beekeeping as a source of income.", "luganda": "Abantu tebaatwalanga kulunda njuki nga mulimu oguvaamu ssente."}
+{"id": "salt-7338", "english": "Bees improve pollination of garden crops and flowers.", "luganda": "Enjuki zirongoosa entambuza y'empumbu mu nnimiro ne mu bimuli."}
+{"id": "salt-7343", "english": "Organizations help society to fight poverty through beekeeping.", "luganda": "Ebitongole biyambako ekitundu okulwanyisa obwavu okuyita mu kulunda enjuki."}
+{"id": "salt-7345", "english": "They have boosted beekeeping in the community.", "luganda": "Batutumudde okulunda enjuki mu kitundu ."}
+{"id": "salt-7347", "english": "She was given five local beehives.", "luganda": "Yaweereddwa emizinga gy'enjuki ettaano ."}
+{"id": "salt-7348", "english": "Women are highly participating in beekeeping.", "luganda": "Abakyala beenygidde nnyo mu kulunda enjuki."}
+{"id": "salt-7355", "english": "The women poultry project collapsed because of disunity among members.", "luganda": "Pulojekiti y'abakazi ey'okulunda enkoko yagwa olw'obutakwatagana mu bannakibiina."}
+{"id": "salt-7742", "english": "This bank has come to help farmers in Uganda.", "luganda": "Eno bbanka ezze kuyamba balimi mu Uganda."}
+{"id": "salt-7795", "english": "The district should establish irrigation schemes and boreholes in the area.", "luganda": "Disitulikiti eteekeddwa okutandikawo eby'okufukirira ne nayikondo mu kitundu."}
+{"id": "salt-7799", "english": "Agriculture is now carried out for commercial purposes.", "luganda": "Kati ebyobulimi n'obulunzi bikolebwa kufunamu ssente."}
+{"id": "salt-7810", "english": "Farmers should take care of their animals.", "luganda": "Abalunzi bateekeddwa okulabirira ensolo zaabwe."}
+{"id": "salt-8266", "english": "People have been advised to engage in Agricultural activities.", "luganda": "Abantu bakubiriziddwa okwetaba mu byobulimi."}
+{"id": "salt-8305", "english": "Most people in my village practise mixed farming.", "luganda": "Abantu abasinga ku kyalo kyange balina n'okulunda."}
+{"id": "salt-8306", "english": "Farmers are making losses.", "luganda": "Abalimi bali mu kufiirizibwa."}
+{"id": "salt-8307", "english": "They were advised to venture into poultry.", "luganda": "Baakubirizibwa okuteeka ssente mu kulunda enkoko."}
+{"id": "salt-8309", "english": "All his chicken died of pneumonia.", "luganda": "Enkoko ze zonna zaafa kirwadde ky'amawuggwe."}
+{"id": "salt-8514", "english": "The government donates animals and rice to Moslems across the country.", "luganda": "Gavumenti egaba ebisolo n'omuceere eri abasiraamu okwetooloola eggwanga."}
+{"id": "salt-8527", "english": "This land is viable for farming.", "luganda": "Ettaka ddungi okulima ko."}
+{"id": "salt-8531", "english": "More people leave villages and farms to live in the cities.", "luganda": "Abantu abasinga baleka ebyalo ne ffaamu okubeera mu bibuga."}
+{"id": "salt-8665", "english": "Farmers use swamps for agricultural activities like vegetable cultivation.", "luganda": "Abalimi bakozesa ebitoogo okulimamu ebintu nga envendiirwa."}
+{"id": "salt-8675", "english": "Majority of people in Uganda grow crops basically for home consumption.", "luganda": "Abantu abasinga mu Uganda balima ebirime nga bya kuliibwa waka."}
+{"id": "salt-8676", "english": "My friend uses tractors to carry out commercial farming in the village.", "luganda": "Mukwano gwagwe akozesa ttulakita okulima ebintu eby'ensimbi mu kyalo."}
+{"id": "salt-8683", "english": "Some youths have invested their money in poultry farming.", "luganda": "Abavubuka abamu batadde ensimbi zaabwe mu kulunda enkoko."}
+{"id": "salt-8910", "english": "The refugees have been given land to engage in Agricultural activities.", "luganda": "Abanooonyiboobubudamu bawereddwa ettaka ly'okulimirako."}
+{"id": "salt-9011", "english": "My brother loves milking the cows.", "luganda": "Muganda wange omulenzi ayagala okukama ente."}
+{"id": "salt-9014", "english": "Garden crops are watered.", "luganda": "Ebimera by'omu nnimiro bufukirirwa amazzi"}
+{"id": "salt-9228", "english": "They migrated with their cattle.", "luganda": "Baasenguka n'ente zaabwe."}
+{"id": "salt-9235", "english": "The cattle do not belong to him.", "luganda": "Ente si zize."}
+{"id": "salt-9278", "english": "More money has been invested in farming.", "luganda": "Ssente endala ziteekeddwa mu byobulimi n'obulunzi."}
+{"id": "salt-9280", "english": "Agricultural projects will be funded.", "luganda": "Pulojekiti z'obulimi zijja kuteekebwamu obuyambi."}
+{"id": "salt-9283", "english": "Farmers need to be guided.", "luganda": "Abalimi beetaaga okulungamizibwa."}
+{"id": "salt-9284", "english": "More land has been provided for farmers.", "luganda": "Abalimi baweereddwa ettaka eddala."}
+{"id": "salt-9286", "english": "Cash crops are very profitable.", "luganda": "Ebirime ebivaamu ensimbi biriko nnyo amagoba."}
+{"id": "salt-9289", "english": "The farmers purchased more seedlings.", "luganda": "Abalimi baagula endokwa endala."}
+{"id": "salt-9290", "english": "He advised the farmers to practise mixed farming.", "luganda": "Yakubiriza abalimi okulima ebirime eby'enjawulo awamu."}
+{"id": "salt-9291", "english": "Farmers made good harvests this year.", "luganda": "Abalimi baakungudde bulungi omwaka guno."}
+{"id": "salt-9292", "english": "Refugees were advised to practice farming.", "luganda": "Abanoonyiboobubudmu baaweebwa amagezi okwettanira ebyobulimi."}
+{"id": "salt-9293", "english": "They invested more money in poultry farming.", "luganda": "Baatadde ssente nnyingi mu kulunda enkoko."}
+{"id": "salt-9295", "english": "Farmers were advised to start sowing since it is a rainy season.", "luganda": "Abalimi baaweebwa amagezi okutandika okusiga kubanga kiseera kya nkuba."}
+{"id": "salt-9329", "english": "Police have arrested a man for stealing his neighbour's cow.", "luganda": "Poliisi ekutte omusajja lwa kubba nte ya muliraanwa we."}
+{"id": "salt-9443", "english": "Many youths are venturing into agriculture.", "luganda": "Bangi beenyigidde mu bulimi n'obulunzi"}
+{"id": "salt-9525", "english": "The new orange sweet potatoes are very delicious.", "luganda": "Lumonde owa kipaapaali omupya awooma nnyo."}
+{"id": "salt-9533", "english": "Farmers sell their produce to the market.", "luganda": "Abalimi batunda ebirime byabwe mu katale."}
+{"id": "salt-9535", "english": "Small plots of land can be used for subsistence farming.", "luganda": "Poloti z'ettaka entono zisobola okukozesebwa okulimibwako emmere y'okulya ewaka."}
+{"id": "salt-9586", "english": "Rice grains are eaten as food.", "luganda": "Empeke z'omuceere ziriibwa ng'emmere."}
+{"id": "salt-9685", "english": "Parents should involve children in productive activities like farming.", "luganda": "Abazadde balina okuyigiriza abaana emirimu emirungi ng'okulima."}
+{"id": "salt-9842", "english": "People engage in agricultural activities to get money.", "luganda": "Abantu beenyigira mu byobulimi okufuna ssente."}
+{"id": "salt-9877", "english": "People have engaged in fish farming.", "luganda": "Abantu beenyigidde mu kulunda ebyennyanja."}
+{"id": "salt-9880", "english": "People in West Nile engage in agricultural activities.", "luganda": "Abantu mu West Nile beenyigira mu byobulimi."}
+{"id": "salt-10129", "english": "You will work hard on roads and farms when rebuilding this nation.", "luganda": "Mujja kussa nnyo amaanyi ku nguudo ne ku by'obulimi nga muzimba eggwanda lino."}
+{"id": "salt-10136", "english": "The car suddenly stopped when a cow was crossing the road.", "luganda": "Emmotoka yayimirira mbagirawo ente bwe yali esala ekkubo."}
+{"id": "salt-10151", "english": "Nine percent of women in Northern Uganda are farmers.", "luganda": "Abakazi mwenda ku buli kikumi mu Bukiikakkono bwa Uganda balimi."}
+{"id": "salt-10152", "english": "Girls as young as three years old and women of all ages always work very hard on the farms.", "luganda": "Abawala abato okuviira ddala ku b'emyaka esatu n'abakazi ab'emyaka egy'enjawulo bulijjo bakola nnyo mu malimiro."}
+{"id": "salt-10201", "english": "All the cattle have been sold from the farm.", "luganda": "Ente zonna ezaali ku faamu baazitunda."}
+{"id": "salt-10282", "english": "Interest on agriculture loans is always tax-exempt.", "luganda": "Amagoba ku ssente eziwolebwa abalimi tegatera kuggibwako musolo."}
+{"id": "salt-10283", "english": "The bank challenged the tax body’s assessment of agricultural loans.", "luganda": "Bbanka yawakanya ebyasalibwawo ekitongole ky'eby'emisolo ku ssente eziwolebwa abalimi."}
+{"id": "salt-10284", "english": "The court ruled that interest on loans to persons who export coffee is not exempted from Income Tax.", "luganda": "Kkooti yasalawo nti amagoba ku ssente eziwolebwa abantu abasuubuza emmwanyi wabweru w'eggwanga zirina okuggibwako omusolo."}
+{"id": "salt-10285", "english": "A tax exemption is only granted to persons engaged in growing crops.", "luganda": "Abo bokka abalima ebirime be batalina kuggibwako musolo ."}
+{"id": "salt-10479", "english": "The communities have been empowered with agricultural skills.", "luganda": "Abantu batendekeddwa mu by'obulimi."}
+{"id": "salt-10609", "english": "The land was also experiencing floods and crops like cassava were rotting.", "luganda": "Ekitundu ekyo era kyali kifuna amataba era ebimera nga muwogo byali bivunda."}
+{"id": "salt-10657", "english": "We have shillings two hundred million for education on coffee production.", "luganda": "Tulinawo obukadde bibiri obw'okukozesa mu kuyigiriza abantu okukola kaawa."}
+{"id": "salt-10660", "english": "Reaction from the locals to coffee revival has shown new challenges.", "luganda": "Engeri abantu gye batuttemu enteekateeka y'okuddaabulula emwanyi ereseewo okusoomooza okulala."}
+{"id": "salt-10683", "english": "They do not know why all the cows have disappeared.", "luganda": "Tebamanyi nsonga lwaki ente zonna zibuze."}
+{"id": "salt-10850", "english": "The truck with the matooke has just arrived.", "luganda": "Loole y'amatooke yaakatuuka."}
+{"id": "salt-10979", "english": "The farmers are complaining about pests affecting their crops.", "luganda": "Abalimi beekubidde enduulu ku birya ebirime byabwe."}
+{"id": "salt-11128", "english": "The flood destroyed the crops.", "luganda": "Amataba gaayonoona ebirime."}
+{"id": "salt-11247", "english": "He is a farmer.", "luganda": "Mulimi."}
+{"id": "salt-11272", "english": "There is a call to involve more women in farming.", "luganda": "Bakuba omulanga okwongera ku muwendo gw'abakazi abeenyigira mu bulimi."}
+{"id": "salt-11320", "english": "The government has been asked to create a conducive environment for farmers.", "luganda": "Gavumenti esabiddwa okuteerawo abalimi embeera ennungi."}
+{"id": "salt-11332", "english": "The coffee farmers have been urged to form groups.", "luganda": "Abalimi ba kaawa basabiddwa okwekolamu ebibinja."}
+{"id": "salt-11333", "english": "Many farmers have left the practice.", "luganda": "Abalimi bangi baleseeyo obulimi."}
+{"id": "salt-11407", "english": "The poor storage of cassava affects its quality.", "luganda": "Entereka ya muwogo embi ekosa omutindo gwa muwogo."}
+{"id": "salt-11408", "english": "The soil in our village is very fertile.", "luganda": "Ettaka ly'omu kyalo kyaffe ggimu nnyo."}
+{"id": "salt-11409", "english": "The farmers have got high yields this season.", "luganda": "Abalimi bafunye amakungula mangi sizoni eno."}
+{"id": "salt-11544", "english": "Livestock farmers in Northern Uganda rear local breeds.", "luganda": "Abalunzi mu bukiikakkono bwa Uganda balunda bisolo eby'olulyo olunnansi."}
+{"id": "salt-11605", "english": "Cassava flour is good for porridge.", "luganda": "Akawunga ka muwogo kalungi okufumbamu obuugi."}
+{"id": "salt-11606", "english": "The ministry of agriculture gave out quality seeds to rural farmers last month.", "luganda": "Minisitule y'eby'obulimi yawa abalimi b'omu byalo ensigo ennungi omwezi oguwedde."}
+{"id": "salt-11890", "english": "They should encourage farmers to start selling their crops.", "luganda": "Basaanidde okukubiriza abalimi okutandika okutunda ebirime byabwe."}
+{"id": "salt-11914", "english": "Farmers in the rural areas were supplied with poor-quality seeds.", "luganda": "Abalimu b'omu byalo baaweebwa ensigo ez'omutindo omubi."}
+{"id": "salt-11931", "english": "Banana growing is no longer profitable.", "luganda": "Okulima amatooke tekukyalimu ssente."}
+{"id": "salt-11932", "english": "Farmers make a lot of profits in coffee growing.", "luganda": "Abalimi bakola ssente nnyingi mu kulima emmwanyi."}
+{"id": "salt-11933", "english": "There has been an increase in fish farming in Eastern Uganda", "luganda": "Abantu beeyongedde okulunda ebyennyanja mu buvanjuba bwa Uganda"}
+{"id": "salt-11945", "english": "Farmers should not be charged taxes.", "luganda": "Abalimi tebalina kuggibwako musolo."}
+{"id": "salt-11946", "english": "There has been a reduction in tax for farmers growing sugarcane.", "luganda": "Abalimi abalima ebikajjo bakendeezeddwako emisolo."}
+{"id": "salt-12018", "english": "A relative amount of funds is allocated to the agricultural sector every financial year.", "luganda": "Mu buli mwaka gw'eby'ensimbi eby'obulimi tebiteekebwamu ssente zemala"}
+{"id": "salt-12027", "english": "Agriculture is the backbone of Uganda's economy.", "luganda": "Eby'obulimi bye biyimirizaawo eby'enfuna bya Uganda"}
+{"id": "salt-12086", "english": "Commercial agriculture is a source of income.", "luganda": "Okulima eby'okutunda kiyamba abantu okweyimirizaawo mu by'enfuna."}
+{"id": "salt-12137", "english": "The agriculture sector contributes to the economic growth of the country.", "luganda": "Eby'obulimi bikola kinene nnyo mu kukulaakulanya eby'enfuna by'eggwanga."}
+{"id": "salt-12138", "english": "I employ over thirty workers on my farm.", "luganda": "Nkozesa abantu abasukka mu makumi asatu ku faamu yange."}
+{"id": "salt-12168", "english": "Crops like rice, millet, and others grow in wetlands.", "luganda": "Ebirime gamba nga omukyere, obulo, n'ebirala birimibwa mu ntobazi."}
+{"id": "salt-12169", "english": "I use a lot of water on my farm.", "luganda": "Mu faamu yange nkozesa amazzi mangi nnyo."}
+{"id": "salt-12173", "english": "He owns the biggest farm in the area.", "luganda": "Faamu esinga obunene mu kitundu yiye."}
+{"id": "salt-12318", "english": "I own a piggery farm.", "luganda": "Nnina faamu y'embizzi."}
+{"id": "salt-12409", "english": "The fertile land in Uganda has facilitated crop husbandry.", "luganda": "Ettaka egimu mu Uganda lisobozesa ebirime okuba ebirungi."}
+{"id": "salt-12589", "english": "Farmers need to create associations.", "luganda": "Abalimi balina okutondawo ebibiina."}
+{"id": "salt-12591", "english": "Farming groups will be supported.", "luganda": "Ebibiina by'obulimi bijja kuyambibwako."}
+{"id": "salt-12602", "english": "There was a foot and mouth disease outbreak in western Uganda.", "luganda": "Ekirwadde kya kalusu kyabalukawo mu bugwanjuba bwa Uganda."}
+{"id": "salt-12639", "english": "Prolonged droughts have affected farming.", "luganda": "Ekyeya kikosezza nnyo eby'obulimi."}
+{"id": "salt-12661", "english": "The previous harvesting season was not good.", "luganda": "Amakungula ag'omulundi oguwedde tegaali malungi."}
+{"id": "salt-12680", "english": "Most ministers possess big farms.", "luganda": "Ba minisita bangi balina faamu ennene."}
+{"id": "salt-12761", "english": "Sugarcane is largely grown in the eastern part of Uganda.", "luganda": "Okusingira ddala ebikajjo birimibwa mu Buvanjuba bwa Uganda."}
+{"id": "salt-12762", "english": "The sugarcane business was not profitable last season.", "luganda": "Bizineesi y'ebikajjo teyali nnungi omwaka oguwedde."}
+{"id": "salt-12910", "english": "The project will bring a great impact on the agriculture sector in Uganda.", "luganda": "Pulojekiti eno ejja kuganyula nnyo eby'obulimi mu Uganda."}
+{"id": "salt-12911", "english": "The government invested funds in agricultural inputs.", "luganda": "Gavumenti yateeka ssente nnyingi nnyo mu bintu ebikozesebwa mu bulimi."}
+{"id": "salt-13002", "english": "Five acres of maize were destroyed by the hail storms.", "luganda": "Yikka ttaano eza kasooli omuzira gwazisanyaawo."}
+{"id": "salt-13258", "english": "The new stop will for the first time allow visitors of the Emburara Farm Lodge", "luganda": "Okuyimirira kwayo okupya kujja kukkiriza abagenyi okuva ku Emburara Farm Lodge omulundi ogusooka."}
+{"id": "salt-13362", "english": "Politicians and commercial agents see forests as obstacles to agriculture and mining.", "luganda": "Ab'ebyobufuzi ne ba agenti b'ebyensimbi balaba ebibira nga ebiremesa eby'obulimi n'obulunzi awamu n'okuyikula eby'obugagga by'omuttaka."}
+{"id": "salt-13372", "english": "Policymakers encourage large-scale agriculture to meet global demands in the market.", "luganda": "Abakozi b'amateeka bakubiriza abalimi abalimira awanene okutuukiriza ebyetaago by'akatale k'ensi yonna."}
+{"id": "salt-13373", "english": "Large plantations encroach on people's homes and are habitants to dangerous animals like primates.", "luganda": "Ennimiro ennene zitwaliramu amaka g'abantu era zibeeramu ebisolo eby'obulabe nga primates."}
+{"id": "salt-13435", "english": "Policymakers support lower-income farmers who rely on crops for their livelihoods.", "luganda": "Abakola amateeka bayamba abalimi bamufunampola abatambuliza obulamu bwabwe ku birime."}
+{"id": "salt-13558", "english": "Rene Haller, a Swiss agronomist to rehabilitate the firm's degraded environment", "luganda": "Rene Haller, omuswisi munnasaayansi w'ebimera n'ebisolo mu kuddaabulula obwebulungulule obwonooneddwa amakolero."}
+{"id": "salt-13566", "english": "Business establishment of pioneer plantations of trees followed by planting of target coastal vegetation.", "luganda": "Okutandikawo bizinensi y'okusimba emiti kyaddirirwa eky'okusimba emiti ku lubalama."}
+{"id": "salt-13861", "english": "Sudan should engage in industrialization and agricultural mechanization.", "luganda": "Sudan yandyenyigidde mu by'amakolero obulimi n'obulunzi obw'okukozesa ebyuma"}
+{"id": "salt-13986", "english": "Mbale roads were unusable because of soil heaps dumped by the contractor.", "luganda": "Enguudo z'e Mbale zaali teziyitikamu olw'entuumo z'ettaka ezaatekebwamu abakozi baalwo."}
+{"id": "salt-14269", "english": "It was revealed that agricultural company Green Horizon was a front for Israel.", "luganda": "Kyategeezebwa nti kkampuni y'ebyobulimi n'obulunzi eya Green Horizon yasembebwa ba Yizirayiri."}
+{"id": "salt-14314", "english": "Excitement over military cooperation and military hardware almost obscured deals in nuclear, oil gas, agriculture, and diamonds.", "luganda": "Okusanyukira enkolagana mu by'amagye si kya bulijjo."}
+{"id": "salt-14326", "english": "Since two thousand seventeen, Burundi banned the export of fruits and vegetables to Rwanda.", "luganda": "Okuva mu nkumi bbiri kkumi na musanvu Burundi yawera okutwala ebibala n'enva endiirwa e Rwanda"}
+{"id": "salt-14365", "english": "Former Agriculture Minister, Victoria Sekitooleko, will deputize Karuhanga.", "luganda": "Eyaliko minisita w'ebyobulimi Victoria Sekitooleko y'ajja okumyuka Karuhanga."}
+{"id": "salt-14379", "english": "Media Council of Kenya is in participation with the Food and Agriculture Organization.", "luganda": "Akakiiko ka bannamawulire mu Kenya kakwataganye n'ebitongole by'emmere n'ebyobulimi."}
+{"id": "salt-14646", "english": "politicians cultivate a political following by attending burial ceremonies", "luganda": "Bannabyabufuzi bafuna nnyo abagoberezi nga beetaba mu kuziika abafu."}
+{"id": "salt-14819", "english": "Votes were sold in an open marketplace the way we buy tomatoes and beans.", "luganda": "Obululu bwatundibwa mu lujjudde mu katale nga bwe tugula ennyaanya n'ebijanjaalo."}
+{"id": "salt-15154", "english": "Farmers always need to plant before the rains start.", "luganda": "Abalimi basaanidde okusimba ebirime ng'enkuba tennatandika."}
+{"id": "salt-15250", "english": "He has given us health insurance and farmers are getting cows.", "luganda": "Atuwadde yinsuwa y'obujjanjabi era abalimi abawa ente."}
+{"id": "salt-15269", "english": "His candidate promises to increase the agricultural sector budget by ten percent.", "luganda": "Gw'awagira asuubiza okwongera ssente mu by'obulimi ebitundu kkumi ku buli kikumi."}
+{"id": "salt-15424", "english": "They removed their teeth and slaughtered cows.", "luganda": "Baggyamu amannyo gaabwe ne basala ente."}
+{"id": "salt-15444", "english": "They were unarmed and peacefully moving with their cows.", "luganda": "Tebaalina bya kulwanyisa era baali batambula mu mirembe nga bali n'ente zaabwe."}
+{"id": "salt-15708", "english": "We need a place where we can grow crops.", "luganda": "Twetaaga ekifo aw'okulimira emmere."}
+{"id": "salt-15827", "english": "The whole family enjoyed eating rice.", "luganda": "Bonna mu maka baali bawoomerwa nnyo omuceere."}
+{"id": "salt-15841", "english": "A gang of teenage boys destroyed his farm late in the night.", "luganda": "Ekibinja ky'abavubuka kyayonoonye faamu ye ekiro mu ttumbi."}
+{"id": "salt-15843", "english": "The farmer has already prepared for his losses.", "luganda": "Omulimi yamala dda okweteekerateekera ssente z'anaafiirwa."}
+{"id": "salt-15885", "english": "Sometimes elephants' waste is used as manure in the people's gardens.", "luganda": "Oluusi obusa bw'enjovu abantu babukozesa ng'ebigimusa mu nnimiro zaabwe."}
+{"id": "salt-15887", "english": "Kampala Capital City Authority has given farmers disease-resistant maize seedlings.", "luganda": "KCCA ewadde abalimi ensigo za kasooli ezigumira obulwadde."}
+{"id": "salt-15888", "english": "Market vendors get Irish potatoes from Kabale.", "luganda": "Abasuubuzi b'omu butale obumonde obuzungu babuggya Kabale."}
+{"id": "salt-15917", "english": "The tourists sat on the beach and ate coconut rice with fish.", "luganda": "Abalambuzi baatuula ku biici ne balya omuceere gwe bakoze mu binazzi nga baguliirako ebyennyanja."}
+{"id": "salt-15990", "english": "She climbed the tree to pick mangoes.", "luganda": "Yalinnya omuti okufuna emiyembe."}
+{"id": "salt-16004", "english": "There is a beehive in the forest.", "luganda": "Waliwo ekiyumba ky'enjuki mu kibira."}
+{"id": "salt-16047", "english": "There are few sugarcane farmers in the country.", "luganda": "Abalimi b'ebikajjo batono mu ggwanga."}
+{"id": "salt-16111", "english": "We have five acres of farmland for growing rice.", "luganda": "Tulina eka z'ettaka ttaano ez'okulimirako omuceere."}
+{"id": "salt-16112", "english": "Some farmers are selling their rice locally and internationally.", "luganda": "Abalimi abamu omuceere gwabwe bagutunda mu ggwanga ne mu nsi z'ebweru."}
+{"id": "salt-16113", "english": "She is making a lot of money from her poultry business.", "luganda": "Akola ssente nnyingi mu kulunda enkoko."}
+{"id": "salt-16127", "english": "Farmers harvested little food because most of their crops dried up in the drought.", "luganda": "Abalimi bafunye amakungula matono kubanga ebirime byabwe ebisinga obungi byakala mu kyeya."}
+{"id": "salt-16143", "english": "Oil waste has poisons that damage the soil and kill crops.", "luganda": "Ebintu ebiteetaagibwa ebiggibwa mu mafuta birimu obutwa obwonoona ettaka n'ebirime."}
+{"id": "salt-16145", "english": "Many farmers lost their cattle to poisoning.", "luganda": "Abalunzi bangi obutwa bwatta ente zaabwe."}
+{"id": "salt-16163", "english": "Dried seeds last longer that's why most customers prefer them.", "luganda": "Ensigo ezikaze ziwangaala, era eyo ye nsonga lwaki bakasitoma ze basinga okwagala."}
+{"id": "salt-16213", "english": "She opened up another poultry shop in the neighboring country.", "luganda": "Yatandikawo edduuka eddala eritunda enkoko mu ggwanga eriri ku muliraano."}
+{"id": "salt-16228", "english": "The president recommended commercial farming as one of the best businesses.", "luganda": "Pulezidenti yakubirizza abantu okwenyigira mu nnima eya bizineesi olw'okuba nti ye bizineesi esingayo obulungi."}
+{"id": "salt-16265", "english": "She supplies chicken to three restaurants in the area.", "luganda": "Atwalira ebirabo by'emmere bisatu mu kitundu kye enkoko."}
+{"id": "salt-16287", "english": "She spoke with one of the farmers who lost their crops in the flood.", "luganda": "Yayogerako n'omu ku balimi abaafiirwa ebirime byabwe mu mataba."}
+{"id": "salt-16298", "english": "The army attacked our village and burnt our farms.", "luganda": "Amagye gaalumbye ekyalo kyaffe ne gookya ennimiro zaffe."}
+{"id": "salt-16302", "english": "Some farmers do not have enough money to support their farms.", "luganda": "Abalimi abamu tebalina ssente zimala kuyimirizaawo ba mu maka gaabwe."}
+{"id": "salt-16304", "english": "The farmers can now access most services of the bank on their phones.", "luganda": "Abalimi kati basobola okufuna empeereza za bbanka ezisinga obungi okuyitira ku masimu gaabwe."}
+{"id": "salt-16315", "english": "Banana wilt destroyed at least three-quarters of the plantations.", "luganda": "Akawuka akalya amatooke kaayonoona kumpi ebitundu bisatu bya kuna eby'ensuku z'amatooke."}
+{"id": "salt-16320", "english": "Ministry of Agriculture helps farmers in different ways.", "luganda": "Ekitongole ky'eby'obulimi kiyamba abalimi mu ngeri ez'enjawulo."}
+{"id": "salt-16330", "english": "The banana plantation owners in the Masaka district have a savings and credit cooperative organization.", "luganda": "Abalimi b'amatooke mu disitulikiti y'e Masaka balina ekibiina mwe batereka era mwe beewola ssente."}
+{"id": "salt-16344", "english": "The garden was covered with fertilizers.", "luganda": "Ennimiro baagibikka ebigimusa."}
+{"id": "salt-16466", "english": "Sickles are used in reaping cereal crops at harvest time.", "luganda": "Ebiwabyo bikozesebwa mu kukungula emmere ey'empeke."}
+{"id": "salt-16570", "english": "She had not included rice on the shopping list.", "luganda": "Ku lukalala lw'ebintu bye yali agenda okukugula yali tataddeeko mukyere."}
+{"id": "salt-16676", "english": "He found the kids playing on the banana plantation.", "luganda": "Yasanga abaana bazannyira mu lusuku lw'amatooke."}
+{"id": "salt-16678", "english": "The banana leaves dried up.", "luganda": "Endagala zaakala."}
+{"id": "salt-16691", "english": "The wind was blowing the banana leaves from side to side.", "luganda": "Empewo yali efuuwa endagala ng'ezizza eno n'eri."}
+{"id": "salt-16700", "english": "Ripe bananas are sweet.", "luganda": "Amenvu agengedde gawooma."}
+{"id": "salt-16703", "english": "The banana plantation is on five hectares of land.", "luganda": "Olusuku lw'amatooke luli ku ttaka eriweza eka ttaano."}
+{"id": "salt-16706", "english": "He planted oranges and pawpaw trees at the side of his plantation.", "luganda": "Yasimba amapaapaali n'emicungwa ku mmabali g'olusuku lwe."}
+{"id": "salt-16710", "english": "Her mother started a poultry farm last year.", "luganda": "Maama we yatandika okulunda enkoko omwaka oguwedde."}
+{"id": "salt-16711", "english": "His pigs were infected with the swine flu.", "luganda": "Embizzi ze zaakwatibwa ssenyiga w'embizzi."}
+{"id": "salt-16715", "english": "The banana plantation owners formed an association yesterday.", "luganda": "Abalimi b'amatooke jjo baatandiseewo ekibiina ekibagatta."}
+{"id": "salt-16746", "english": "Her brother is planning to start a mushroom farm in Jinja.", "luganda": "Mwannyina ateekateeka kutandika kulima butiko e Jinja."}
+{"id": "salt-16748", "english": "The Local Council One chairperson for Kamuli held a meeting with some sugarcane farmers.", "luganda": "Ssentebe wa LC1 e Kamuli yafuna olukungaana n'abamu ku balimi b'ebikajjo."}
+{"id": "salt-16760", "english": "He wrote a report about the benefits of the new type of tomatoes.", "luganda": "Yawandiika ku miganyulo egiri mu kika ky'ennyanya ekipya."}
+{"id": "salt-16817", "english": "Beekeeping has been a good source of income for my family.", "luganda": "Okulunda enjuki kusobozesezza amaka gaffe okufuna ssente."}
+{"id": "salt-16846", "english": "The government promised to distribute hoes to the farmers.", "luganda": "Gavumenti yasuubiza okuwa abalimi enkumbi."}
+{"id": "salt-16897", "english": "All farmers should register their land with the land committee.", "luganda": "Abalimi bonna basaanidde okuwandiisa ettaka lyabwe n'akakiiko akakola ku by'ettaka."}
+{"id": "salt-16898", "english": "Pruning coffee trees allows them to grow new branches with more fruits.", "luganda": "Okusalira emmwanyi kiziyamba okuleeta amatabi amalala era ne zibala emmwanyi nnyingi."}
+{"id": "salt-16899", "english": "The government distributed coffee seeds to farmers in my village.", "luganda": "Gavumenti yagabira abalimi b'omu kyalo kyange ensigo z'emmwanyi."}
+{"id": "salt-16903", "english": "The government allocated little money to the agriculture sector.", "luganda": "Gavumenti etadde ssente ntono nnyo mu by'obulimi."}
+{"id": "salt-16904", "english": "Our cow died after being given fake dewormers yesterday.", "luganda": "Ente yaffe yafudde jjo oluvannyuma lw'okugiwa eddagala ly'ebiwuka erikyupule."}
+{"id": "salt-16932", "english": "These days, many farmers in Uganda have adopted commercial farming.", "luganda": "Ennaku zino, abalimi bangi mu Uganda balima emmere ey'okutunda."}
+{"id": "salt-16966", "english": "Most crops dried up because we have not received rain for two months.", "luganda": "Ebirime bingi byakala olw'okuba tumaze emyezi ebiri nga tetufuna nkuba."}
+{"id": "salt-16979", "english": "More farmers are rearing rabbits because they are profitable.", "luganda": "Abalunzi bangi balunda obumyu olw'okuba bulimu ssente."}
+{"id": "salt-17030", "english": "Farmers should embrace better farming methods.", "luganda": "Abalimi n'abalunzi basaanidde okugoberera enkola ennungi ey'okulima n'okulunda."}
+{"id": "salt-17032", "english": "An unfavorable climate discourages agricultural activities.", "luganda": "Embeera y'obudde etali nnungi eremesa abantu okwenyigira mu by'okulima."}
+{"id": "salt-17066", "english": "The government has increased agricultural output through National Agricultural Advisory Services.", "luganda": "Okuyitira mu kitongole ekiyitibwa National Agricultural Advisory Services, gavumenti eyongedde ku bungi bw'ebintu ebikozesebwa mu kulima."}
+{"id": "salt-17067", "english": "Farmers need access to improved seed varieties.", "luganda": "Abalimi beetaaga okuba n'obusobozi bw'okufuna ensigo ezirongoseddwamu."}
+{"id": "salt-17068", "english": "Farmers use herbicides to kill weeds from the garden.", "luganda": "Abalimi bakozesa eddagala okutta omuddo mu nnimiro."}
+{"id": "salt-17069", "english": "Uganda should export good quality agricultural products.", "luganda": "Ebirime Uganda by'ettunda ebweru w'eggwanga bisaanidde okuba ku mutindo omulungi."}
+{"id": "salt-17075", "english": "Most of the Ugandans are employed by the Agricultural sector.", "luganda": "Bannayuganda abansinga obungi bakozesebwa mu kitongole ky'eby'obulimi."}
+{"id": "salt-17209", "english": "The heavy rains have destroyed her crops.", "luganda": "Enkuba efuddemba eyonoonye ebirime bye."}
+{"id": "salt-17217", "english": "Crops thrive in that area because the soil is fertile.", "luganda": "Ebirime bidda bulungi mu kitundu ekyo kubanga ettaka gimu."}
+{"id": "salt-17221", "english": "Most of the farmers in that area grow beans.", "luganda": "Abalimi abasinga obungi mu kitundu ekyo balima bijjanjalo."}
+{"id": "salt-17222", "english": "Trees protect the soil from running water which could wash it away.", "luganda": "Emiti giyamba ettaka obutakulukusibwa mazzi."}
+{"id": "salt-17223", "english": "I have planted a mango tree in my compound.", "luganda": "Nsimbye omuti gw'omuyembe mu lujja lwange."}
+{"id": "salt-17443", "english": "Farmers lack pesticides and insecticides to control diseases.", "luganda": "Abalimi tebalina ddagala lya kufuuyira biwaka mu birime byabwe."}
+{"id": "salt-17444", "english": "Farmers recorded low yields in the last planting season.", "luganda": "Abalimi baafuna amakungula matono nnyo mu sizoni ewedde."}
+{"id": "salt-17445", "english": "Farmers should use effective and efficient agricultural measures to control the spread of pests and diseases.", "luganda": "Abalimi basaanidde okugoberera enkola ennungi okusobola okutangira okusaasaana kw'ebiwuka."}
+{"id": "salt-17446", "english": "Some farmers have been discouraged by the low maize prices on the market.", "luganda": "Abalimi abamu baweddemu amaanyi olw'emiwendo gya kasooli egiri wansi."}
+{"id": "salt-17447", "english": "The government purchased disease-resistant seeds for the farmers.", "luganda": "Gavumenti yagulira abalimi ensigo eziggumira ebirwadde ebirumba ebirime."}
+{"id": "salt-17476", "english": "Farmers in Lwengo district lack enough market for their agricultural produce.", "luganda": "Abalimi mu disitulikiti y'e Lwengo tebalina butale bumala obw'ebirime byabwe."}
+{"id": "salt-17477", "english": "Farmers sold some of their products at lower prices because of the low demand.", "luganda": "Abalimi baatunda ebimu ku birime byabwe ku bbeeyi eya wansi olw'okuba batono abaali babyetaaga."}
+{"id": "salt-17481", "english": "The agricultural sector should be given more funds in the next financial year.", "luganda": "Eby'obulimi birina okuteekebwamu ssente nnyingi mu mwaka gw'eby'enfuna ogujja."}
+{"id": "salt-17482", "english": "Uganda should export good quality agricultural produce.", "luganda": "Uganda erina okutunda wabweru w'eggwanga ebirime ebiri ku mutindo omulungi."}
+{"id": "salt-17589", "english": "Pass me that cup of coffee.", "luganda": "Mpeereza ekikopo kya kaawa ekyo."}
+{"id": "salt-17614", "english": "The goats have drunk the water that was in the basin.", "luganda": "Embuzi zinywedde amazzi agabadde mu bbenseni."}
+{"id": "salt-17615", "english": "The disease has affected the coffee business.", "luganda": "Ekirwadde kikoseza bizineesi y'emmwannyi."}
+{"id": "salt-17782", "english": "The hen has spent three days without laying on its eggs.", "luganda": "Enkoko emmaze ennaku ssatu nga temaamira."}
+{"id": "salt-17784", "english": "The sheep have been running around my compound.", "luganda": "Endiga ebadde eddukira mu luggya lwange."}
+{"id": "salt-17916", "english": "He was given disease-free bean seedlings last season.", "luganda": "Mu sizoni ewedde yaweebwa ensigo z'ebinjanjalo ezitalumbibwa ndwadde."}
+{"id": "salt-17917", "english": "His crops dried up due to insufficient water.", "luganda": "Ebirime bye byakala olw'okubulwa amazzi agamala."}
+{"id": "salt-17962", "english": "Some coffee types are grown in mountains.", "luganda": "Ebikka ebimu eby'emmwanyi birimibwa ku nsozi."}
+{"id": "salt-17988", "english": "His farm was infested with rats.", "luganda": "Faamu ye yalimu emmese nnyingi."}
+{"id": "salt-18059", "english": "Government should assist farmers in rural areas.", "luganda": "Gavumenti esaanidde okuwa abalimi obuyambi mu bitundu eby'omu byalo."}
+{"id": "salt-18084", "english": "Many farmers are complaining about the pests which are destroying their crops.", "luganda": "Abalimi bangi beemulugunya olw'ebiwuka ebyonoona ebirime byabwe."}
+{"id": "salt-18117", "english": "The doctor told her to eat more vegetables than meat.", "luganda": "Omusawo yamugamba okusinga okulya enva endiirwa mu kifo ky'ennyama."}
+{"id": "salt-18120", "english": "The seedlings are ready to be transferred to the garden.", "luganda": "Ebimera ebyo bituuse okusimbuliza."}
+{"id": "salt-18129", "english": "She plants vegetables in her backyard.", "luganda": "Asimba enva endiirwa emmanju."}
+{"id": "salt-18130", "english": "Their family depends entirely on agriculture.", "luganda": "Ab'omu maka ge beesigamye ku bulimi na ku bulunzi bwokka."}
+{"id": "salt-18242", "english": "She has three female pigs on her farm.", "luganda": "Alina embizzi enkazi ssatu mu faamu ye."}
+{"id": "salt-18247", "english": "The farming project was targeting Northern Uganda.", "luganda": "Pulojekiti eyo ey'okulunda ebadde eruubirira bantu b'omu Mambuka ga Uganda."}
+{"id": "salt-18248", "english": "His brother developed an application for predicting crop yield.", "luganda": "Muganda we alina kye yayiiya ekyeyambisibwa mu kuteebereza engeri amakungula gye ganaabaamu."}
+{"id": "salt-18262", "english": "Fish farming is an upcoming popular business.", "luganda": "Bizineesi y'okulunda ebyennyanja etandise okwettanirwa."}
+{"id": "salt-18296", "english": "A kilogram of fresh beans is four thousand Ugandan shillings in that market.", "luganda": "Mu katale ako kilo emu ey'ebijanjaalo eggula siringisi enkumi nnya mu za Uganda."}
+{"id": "salt-18305", "english": "We grow mushrooms on our farm.", "luganda": "Tulima obutikko ku faamu yaffe."}
+{"id": "salt-18320", "english": "The crops were properly spaced in a row.", "luganda": "Ebirime byaweebwa amabanga agamala."}
+{"id": "salt-18334", "english": "The stormy winds destroyed most of her crops in the field.", "luganda": "Embuyaga yasaanyaawo ebirime bye ebisinga obungi mu nnimiro."}
+{"id": "salt-18363", "english": "Farm tools are kept in a dry place so that they do not rust.", "luganda": "Ebikozesebwa mu faamu biterekebwa mu kifo ekikalu bireme kutalaga."}
+{"id": "salt-18366", "english": "Everyone uses their hoe in the garden.", "luganda": "Buli omu akozesa nkumbi ye mu nnimiro."}
+{"id": "salt-18367", "english": "We use hoes to dig in the field.", "luganda": "Tukozesa enkumbi okulimu mu nnimiro."}
+{"id": "salt-18373", "english": "The villagers gather together and drink brewed millet from the pot.", "luganda": "Ab'ekyalo bakungaana wamu ne banywera amalwa ku nsuwa."}
+{"id": "salt-18391", "english": "We collected the fallen mangoes from the ground.", "luganda": "Twalonda emiyembe egyali gigudde wansi."}
+{"id": "salt-18494", "english": "The hoes are kept in a dry place so that they do not rust.", "luganda": "Enkumbi ziterekebwa mu kifo ekikalu zireme kutalaga."}
+{"id": "salt-18495", "english": "He was weeding his flower bed.", "luganda": "Yali alima mu bimmuli bye ebito."}
+{"id": "salt-18496", "english": "She used the bucket to fetch water for use on the farm.", "luganda": "Yakozesa akalobo okukima amazzi ag'okukozesa mu faamu."}
+{"id": "salt-18497", "english": "Farmers are advised to sow groundnut seeds in rows putting one seed per hole.", "luganda": "Abalimi baweebwa amagezi okusimba ebinyeebwa mu nnyiriri era nga mu buli kinnya bateekamu ensigo emu."}
+{"id": "salt-18504", "english": "Crops growing on a fertile land bear lots of fruits.", "luganda": "Ebirime ebiba bisimbiddwa ku ttaka egimu bibala nnyo."}
+{"id": "salt-18505", "english": "People harvest coffee with their hands.", "luganda": "Abantu banoga emmwanyi nga bakozesa mikono gyabwe."}
+{"id": "salt-18506", "english": "The maize husks looked green and fresh.", "luganda": "Ebikuta bya kasooli byali birabika nga byakiragala era nga bikyali bibisi."}
+{"id": "salt-18534", "english": "I have never cooked millet before.", "luganda": "Sifumbangako ku kalo."}
+{"id": "salt-18536", "english": "Dogs naturally eat small animals like rabbits and hens.", "luganda": "Embwa zitera kulya obusolo obutonotono ng'obumyu n'enkoko."}
+{"id": "salt-18550", "english": "There are three cows in the kraal.", "luganda": "Mu kiraalo mulimu ente ssatu."}
+{"id": "salt-18666", "english": "Some crops don't grow well in rocky areas.", "luganda": "Ebirime ebimu tebikula bulungi mu bitundu ebirimu enjazi."}
+{"id": "salt-18689", "english": "She bought irish potatoes and made chips for herself.", "luganda": "Yagula obumonde obuzungu ne yeekolera kipusi."}
+{"id": "salt-18697", "english": "Chips and chicken are the most common snack combination.", "luganda": "Kipusi n'enkoko y'emmere abantu gye basinga okwettanira."}
+{"id": "salt-18716", "english": "There is goat racing at the playground this afternoon.", "luganda": "Mu kisaawe leero wagenda kubaayo empaka z'embuzi."}
+{"id": "salt-18722", "english": "We grow beans on our farm.", "luganda": "Ku faamu yaffe tulimako bijjanjaalo."}
+{"id": "salt-18750", "english": "The roots of the trees hold the soil particles together to prevent soil erosion.", "luganda": "Emirandira gy'emiti ginyweza ettaka ne litakulukusibwa mukoka."}
+{"id": "salt-18752", "english": "Steep slopes have poor soils that are prone to erosion.", "luganda": "Ebifo ebirimu ebikko eby'amaanyi bibaamu ettaka bbi erisobola okukulukusibwa mukoka."}
+{"id": "salt-18755", "english": "Forests help in rainfall formation which makes our crops grow.", "luganda": "Ebibira biyamba mu kutonyesa enkuba era kino kisobozesa ebirime byaffe okukula."}
+{"id": "salt-18795", "english": "Agriculture has contributed to the growth of Uganda's national economy.", "luganda": "Eby'obulimi n'obulunzi bye bimu ku ebyo ebitumbudde eby'enfuna bya Uganda."}
+{"id": "salt-18798", "english": "The doctor started a poultry business to make extra money.", "luganda": "Omusawo yatandikawo omulimu gw'okulunda enkoko asobole okufuna ssente eziwerako."}
+{"id": "salt-18800", "english": "Piggery is a good business for me to invest in.", "luganda": "Okulunda embizzi mulimu mulungi okuteekamu ssente."}
+{"id": "salt-18802", "english": "Our family feeds on the food we grow on our farm.", "luganda": "Ab'omu maka gaffe balya emmere gye tulima mu faamu yaffe."}
+{"id": "salt-18806", "english": "The government spent a lot of money buying insecticides to spray the locusts.", "luganda": "Gavumenti yakozesa ssente nnyingi nnyo okugula eddagala ly'okufuuyira enzige."}
+{"id": "salt-18819", "english": "Farmers in the district are counting losses after a prolonged dry spell.", "luganda": "Abalimu abali mu disitulikiti baafiirwa nnyo olw'ekyeya ekimaze ebbanga eddene."}
+{"id": "salt-18821", "english": "My mother earns money from passion fruit farming.", "luganda": "Maama wange ssente azifuna mu kulima butunda."}
+{"id": "salt-18822", "english": "He spends a lot of money on pesticides.", "luganda": "Asaasanya ssente nnyingi mu kugula eddala ly'okufuuyira ebiwuka."}
+{"id": "salt-18824", "english": "All the crops in the area dried up due to drought.", "luganda": "Ebirime byonna mu kitundu byakala olw'ekyeya."}
+{"id": "salt-18825", "english": "She resorted to piggery when she lost her job during the pandemic.", "luganda": "Yatandika okulunda embizzi bwe yafiirwa omulimu gwe mu kiseera ky'ekirwadde."}
+{"id": "salt-18826", "english": "The yield of maize this season was very poor for most farmers.", "luganda": "Amakungula ga kasooli gabadde mabi nnyo mu sizoni eno eri abalimi abasinga obungi."}
+{"id": "salt-18830", "english": "Many farmers lost their crops in the flood.", "luganda": "Abalimi bangi baafiirwa ebirime byabwe mu mataba."}
+{"id": "salt-18832", "english": "The authority responsible for wetlands has banned farming in swamps.", "luganda": "Ab'obuyinza abavunaanyizibwa ku ntobazi baganyi abantu okulimira mu bisenyi."}
+{"id": "salt-18912", "english": "He grows pineapples on one of his farms.", "luganda": "Alima nnanaansi mu emu ku faamu ze."}
+{"id": "salt-18924", "english": "The government is fundraising money to buy insecticides.", "luganda": "Gavumenti eri mu kusonda ssente ez'okugula eddagala ly'okufuuyira obuwuka."}
+{"id": "salt-18925", "english": "He donated food to the farmers whose crops were destroyed by the locusts.", "luganda": "Yawa emmere abalimi enzige be zaayonoonera ebirime byabwe."}
+{"id": "salt-18929", "english": "The wind blew the locusts towards our farm.", "luganda": "Empewo yafuuwa enzige n'ezizza mu faamu yaffe."}
+{"id": "salt-18931", "english": "Our neighbors bought insecticide to spray the swarm of bees.", "luganda": "Baliraanwa baffe baagula eddagala ly'okufuuyira enjuki."}
+{"id": "salt-18934", "english": "The government needs money to buy agricultural equipment for the district teams.", "luganda": "Gavumenti yeetaaga ssente ez'okugulira ttiimu y'oku disitulikiti ebintu ebikozesebwa mu kulima n'okulunda."}
+{"id": "salt-18935", "english": "The desert locusts have eaten all the leaves on our crops.", "luganda": "Enzige ziridde ebikoola ku birime byaffe byonna."}
+{"id": "salt-18940", "english": "The government used helicopters to spray insecticides to stop the spread of the locusts.", "luganda": "Gavumenti yakozesa ennyonyi okufuuyira enzige zireme kusaasanira bitundu birala."}
+{"id": "salt-19049", "english": "Agriculture is a source of employment for the people.", "luganda": "Eby'obulimi biwa abantu emirimu."}
+{"id": "salt-19092", "english": "Some farmers lack enough market for their produce.", "luganda": "Abalimi abamu tebalina katale kamala wa kutunda birime byabwe."}
+{"id": "salt-19122", "english": "The farmer watered his crops during the dry season.", "luganda": "Omulimi yafukirira ebirime bye mu kiseera enkuba bwe yali nga tetonnya."}
+{"id": "salt-19163", "english": "He started rearing chicken in the lockdown after losing his job.", "luganda": "Yatandika okulunda enkoko mu kiseera ky'omuggalo oluvannyuma lwokufiirwa omulimu gwe."}
+{"id": "salt-19231", "english": "The farmer fenced his land with barbed wire.", "luganda": "Omulimi yeetoolozza ettaka lye ssengenge."}
+{"id": "salt-19252", "english": "Pig farming is widely carried out in all regions of Uganda.", "luganda": "Abantu balunda embizzi mu bitundu bya Uganda bingi."}
+{"id": "salt-19258", "english": "The most common breed of pigs in Uganda is the large black.", "luganda": "Ekika ky'embizzi ekisinga okulabika mu Uganda y'eyo ennene enzirugavu."}
+{"id": "salt-19413", "english": "Agriculture is a common economic activity in Uganda", "luganda": "Abantu bangi mu Uganda bafuna ssente mu kulima."}
+{"id": "salt-19418", "english": "The change in seasons confused farmers on when to plant their crops.", "luganda": "Enkyukakyuka mu mbeera y'obudde yatabula abalimi ne batamanya ddi lwe basaanidde okusimba birime."}
+{"id": "salt-19422", "english": "Swarms of locusts are destroying crops in Northern Uganda.", "luganda": "Enzige zoonoona ebirime mu bukiikakkono bwa Uganda."}
+{"id": "salt-19532", "english": "She sells bananas in the trading center.", "luganda": "Atundira amatooke mu sitenseni."}
+{"id": "salt-19538", "english": "Pigs play in muddy paddles.", "luganda": "Embizzi zizannyira mu bisooto."}
+{"id": "salt-19627", "english": "The farmer has a small tractor.", "luganda": "Omulimi alina tulakita entono."}
+{"id": "salt-19692", "english": "They took samples of the soil to the laboratory.", "luganda": "Baatwala erimu ku ttaka mu keberezo ."}
+{"id": "salt-19709", "english": "Most of the people in that district rely on farming as a source of income.", "luganda": "Abantu abasinga obungi mu disitulikiti eyo ssente ez'okweyimirizaawo baziggya mu bulimi."}
+{"id": "salt-19716", "english": "The residents are worried that the cracks in the soil are a sign of an oncoming landslide.", "luganda": "Abatuuze beeraliikirivu nti enjatika ziraga nti ettaka ligenda kubumbulukuka."}
+{"id": "salt-19717", "english": "Onions are grown on a large scale in the Southwestern part of Uganda.", "luganda": "Abantu mu bitundu by'ebukiikaddyo eby'ebugwanjuba bwa Uganda balima nnyo obutungulu."}
+{"id": "salt-19719", "english": "My mother cleared that land to plant maize.", "luganda": "Maama wange yatereeza ekifo ekyo asobole okusimbamu kasooli."}
+{"id": "salt-19720", "english": "Onions take around four months to mature.", "luganda": "Obutungulu butwala emyezi ng'ena okukula."}
+{"id": "salt-19721", "english": "The government has donated tree seedlings to many farmers in this country.", "luganda": "Gavumenti ewadde abalimi bangi mu ggwanga lino endokwa z'emiti."}
+{"id": "salt-19722", "english": "My father has planted three mango trees in his compound.", "luganda": "Taata wange yasimba emiti gy'emiyembe esatu mu luggya lwe."}
+{"id": "salt-19723", "english": "Landslides are common in mountainous areas because their soils are weak.", "luganda": "Ettaka litera okubumbulukuka mu bitundu by'ensozi olw'okuba ettaka teriba ggumu."}
+{"id": "salt-19733", "english": "These slopes have fertile soil which is good for farming.", "luganda": "Ku mmabbali g'olusozi olwo ettaka ggimu era libazza bulungi ebirime."}
+{"id": "salt-19734", "english": "Trees hold the soil particles firmly together to avoid cracks that may cause a landslide.", "luganda": "Emiti gikwata ne ginyweza ettaka okwewala enjatika eziyinza okuvaako okubumbulukuka kw'ettaka."}
+{"id": "salt-19735", "english": "The soil in this area is sandy.", "luganda": "Ettaka mu kitundu kino lya musenyu."}
+{"id": "salt-19757", "english": "The government distributed posho and beans to the less privileged citizens during the pandemic.", "luganda": "Gavumenti yagabira abantu abaavu akawunga n'ebijanjaalo mu kiseera ky'ekirwadde."}
+{"id": "salt-19799", "english": "My poultry business made losses during the pandemic.", "luganda": "Bizineesi y'enkoko yakola loosi mu kiseera ky'ekirwadde."}
+{"id": "salt-19812", "english": "My mother bought two pineapples from the market.", "luganda": "Maama wange yagula enaanaasi bbiri okuva mu katale."}
+{"id": "salt-19888", "english": "This new road has eased the transportation of farmers' goods to the market.", "luganda": "Oluguudo luno olupya lukifudde kyangu eri abalimi okutambuza ebirime byabwe okutuuka mu katale."}
+{"id": "salt-19912", "english": "My mother raises money for our school fees by selling bananas from her farm.", "luganda": "Maama wange afuna ssente za fiizi zaffe ng'atunda amatooke okuva mu lusuku lwe."}
+{"id": "salt-19936", "english": "My grandfather chose his second son to take over his poultry business.", "luganda": "Jjajja wange omusajja yalonda mutabani we ow'okubiri okuddukanya bizineesi ye ey'okulunda enkoko."}
+{"id": "salt-19981", "english": "That woman sells her rice at a cheap price.", "luganda": "Omukazi oyo taseera muceere gwe."}
+{"id": "salt-20030", "english": "She invested in a poultry business to top up on her monthly salary.", "luganda": "Yatandika okulunda enkoko asobole okwongereza ku musaala gwe ogw'omwezi."}
+{"id": "salt-20063", "english": "Some farmers make use of the sun to dry their crops.", "luganda": "Abalimi abamu ebirime byabwe babikaliza mu kasana."}
+{"id": "salt-20119", "english": "My aunt sells maize along the roadside.", "luganda": "Ssenga wange atundira kasooli ku mabbali g'ekkubo."}
+{"id": "salt-20188", "english": "This restaurant is famous for serving the best chicken in the city.", "luganda": "Ekirabo ky'emmere kino kimanyiddwa olw'okugabula enkoko esinga okuwooma mu kibuga."}
+{"id": "salt-20262", "english": "My bedsheets were made from cotton.", "luganda": "Amasuuka gange baagakola mu pamba."}
+{"id": "salt-20282", "english": "Cotton is one of Uganda's major cash crops that is used to make clothes.", "luganda": "Ppamba kye kimu ku birime ebikolebwamu engoye Uganda by'esinga okufunamu ssente."}
+{"id": "salt-20288", "english": "My father sells goat meat in the market.", "luganda": "Taata wange atunda nnyama ya mbuzi mu katale."}
+{"id": "salt-20289", "english": "She harvested all the ripe mangoes from the tree.", "luganda": "Yakungudde emiyembe gyonna egyabadde gyengedde ku muti."}
+{"id": "salt-20290", "english": "The farmers are harvesting beans from their gardens.", "luganda": "Abalimi bakungula bijanjaalo okuva mu nnimiro zaabwe."}
+{"id": "salt-20291", "english": "The low maize production was caused by the long drought.", "luganda": "Kasooli obutayala kyava ku kyeya ekiwanvu."}
+{"id": "salt-20293", "english": "We harvested ten bags of maize from our farm last season.", "luganda": "Sizoni ewedde twakungula ensawo za kasooli kkumi okuva mu nnimiro yaffe."}
+{"id": "salt-20297", "english": "Rice takes about thirty minutes to cook properly.", "luganda": "Omuceere gutwala eddakiika ng'asatu okuggya obulungi."}
+{"id": "salt-20308", "english": "Some clothes are made from cotton, nylon and silk fabrics.", "luganda": "Engoye ezimu bazikola mu ppamba, mu nnayirooni, ne mu siriki."}
+{"id": "salt-20923", "english": "He earned a lot of money from his piggery project.", "luganda": "Yafuna ssente nnyingi nnyo mu pulojeekiti ye ey'okulunda embizzi."}
+{"id": "salt-20957", "english": "We only picked ripe mangoes from the tree.", "luganda": "Ku muti twawanulako miyembe myengevu gyokka."}
+{"id": "salt-21223", "english": "Some people entirely depend on farming as a source of income.", "luganda": "Abantu abamu beesigamye ku bya kulima na kulunda byokka era nga mwe baggya ssente."}
+{"id": "salt-21236", "english": "In Uganda, most sugar cane plantations are owned by individuals.", "luganda": "Mu Uganda amasamba g'ebikajo agasinga obungi ga bantu kinnoomu."}
+{"id": "salt-21311", "english": "Roosters are essential in the poultry farm.", "luganda": "Enkoko empanga ziba za mugaso nnyo mu faamu."}
+{"id": "salt-21314", "english": "The cow was slaughtered on Christmas.", "luganda": "Ente yattibwa ku Ssekkukulu."}
+{"id": "salt-21316", "english": "He likes eating chicken.", "luganda": "Ayagala nnyo okulya enkoko."}
+{"id": "salt-21360", "english": "She gave up her job at the bank to do farming.", "luganda": "Yalekulira omulimu gwe mu banka asobole okukola ogw'okulima n'okulunda."}
+{"id": "salt-21397", "english": "The machines in the coffee factory were operating at a high speed.", "luganda": "Ebyuma ebiri mu kyuma ky'emmyanyi byali biddukira ku sipiidi ya waggulu nnyo."}
+{"id": "salt-21438", "english": "When a mango tree reaches maturity, it produces mangoes.", "luganda": "Omuti gw'omuyembe bwe gukula, gussaako emiyembe."}
+{"id": "salt-21443", "english": "Trees help in preventing flooding and soil erosion.", "luganda": "Emiti giyamba mu kutangira amataba ne mukoka."}
+{"id": "salt-21545", "english": "When it started raining, the girls took shelter under the mango tree.", "luganda": "Enkuba bwe yatandise okutonnya, abawala beggamye wansi w'omuti gw'omuyembe."}
+{"id": "salt-21557", "english": "My brother took the cattle to graze in a nearby field.", "luganda": "Muganda wange yatutte ente okulya omuddo ku ttale eriri okumpi."}
+{"id": "salt-21587", "english": "At school, we eat beans and rice for lunch every Sunday.", "luganda": "Ku ssomero buli lwa Ssande tulya bijanjaalo na muceere."}
+{"id": "salt-21604", "english": "My brother milks the cows every morning.", "luganda": "Muganda wange akama ente buli ku makya."}
+{"id": "salt-21643", "english": "She cut banana leaves to cover the food.", "luganda": "Yasaze endagala ez'okusaanika emmere."}
+{"id": "salt-21694", "english": "That type of sugarcane is usually sweet and juicy.", "luganda": "Ekika ky'ekikajjo ekyo kitera okuwooma n'okubaamu supu."}
+{"id": "salt-21708", "english": "You can get fresh vegetables from the market.", "luganda": "Osobola okufuna enva endiirwa ennungi mu katale."}
+{"id": "salt-21735", "english": "His cow has been missing since last week.", "luganda": "Ente ye yabula okuva wiiki ewedde."}
+{"id": "salt-21770", "english": "The farmer has bought planting seeds.", "luganda": "Omulimi aguze ensigo ez'okusimba."}
+{"id": "salt-21772", "english": "The farmer has two children.", "luganda": "Omulimi alina abaana babiri."}
+{"id": "salt-21807", "english": "He is an expert in agriculture.", "luganda": "Mulimi mukugu."}
+{"id": "salt-21834", "english": "The desert locusts ate all the maize in the garden.", "luganda": "Enzige ezaava mu ddungu zaalya kasooli yenna mu nnimiro."}
+{"id": "salt-21835", "english": "Don't spray pesticides near the children's playground.", "luganda": "Tofuuyira ddagala lya biwuka okumpi n'ekisaawe abaana we bazannyira."}
+{"id": "salt-21836", "english": "His crops were damaged by the strong wind.", "luganda": "Ebimera bye kibuyaga yabyonoona."}
+{"id": "salt-21840", "english": "The heavy rains washed away the soil.", "luganda": "Enkuba ey'amaanyi yatutte ettaka."}
+{"id": "salt-21851", "english": "They carry out farming on a large scale.", "luganda": "Balima ku kigero ekinene."}
+{"id": "salt-21862", "english": "The farmers expected rain at the beginning of this month.", "luganda": "Abalimi baali basuubira enkuba okutonnya ku ntandikwa y'omwezi guno."}
+{"id": "salt-21927", "english": "The farmer claims that the land belongs to him.", "luganda": "Omulimi agamba nti ettaka lilye."}
+{"id": "salt-21933", "english": "She reads magazines as she waits for her coffee.", "luganda": "Asoma magazini nga bw'alinda kaawa we."}
+{"id": "salt-21963", "english": "The local farmer harvests big watermelons.", "luganda": "Omulimi w'omu kitundu akungula wootameroni ennene."}
+{"id": "salt-22000", "english": "The Tigers got the bird flu virus after eating raw chicken.", "luganda": "Tayiga zaafunye ssenyiga w'ebinyonyi oluvannyuma lw'okulya enkoko embissi."}
+{"id": "salt-22036", "english": "The cow dung which is in the kraal will be taken to the garden as manure.", "luganda": "Obusa obuli mu kiraalo bujja kutwalibwa mu nnimiro bukole ng'ekigimusa."}
+{"id": "salt-22053", "english": "After digging the holes, we placed the seeds into the ground.", "luganda": "Bwe twamala okusima ebinnya, twabiteekamu ensigo."}
+{"id": "salt-22062", "english": "Some cows do not produce milk.", "luganda": "Ente ezimu tezivaamu mata."}
+{"id": "salt-22081", "english": "The cows are milked in the morning and evening.", "luganda": "Ente zikamwa ku makya n'akawungeezi."}
+{"id": "salt-22083", "english": "His father has a dairy shop.", "luganda": "Taata we alina edduuka eritunda amata."}
+{"id": "salt-22085", "english": "He milks the cows every day after work.", "luganda": "Akama ente buli lunaku ng'amaze okukola."}
+{"id": "salt-22091", "english": "He has twenty employees working on his farm.", "luganda": "Alina abakozi amakumi abiri abakola mu faamu ye."}
+{"id": "salt-22092", "english": "We ate raw cabbages in the salads.", "luganda": "Twalya emboga embisi mu saladi."}
+{"id": "salt-22095", "english": "He milks the cows with his own hands.", "luganda": "Akozesa ngalo ze okukama ente."}
+{"id": "salt-22102", "english": "We poured food into the trough for the hens and cocks to eat.", "luganda": "Emmere twagiyiwa mu katiba enkoko zisobole okugirya."}
+{"id": "salt-22110", "english": "He milks the cows twice a day.", "luganda": "Ente azikama emirundi ebiri olunaku."}
+{"id": "salt-22111", "english": "Local breed cows do not produce a lot of milk.", "luganda": "Ente z'ekinnansi tezivaamu mata mangi."}
+{"id": "salt-22112", "english": "He wants to learn how to milk cows.", "luganda": "Ayagala kuyiga kukama nte."}
+{"id": "salt-22113", "english": "One day, I will have my own livestock farm.", "luganda": "Olumu nja kubeera ne faamu eyange ku bwange ey'ente."}
+{"id": "salt-22125", "english": "Vegetables help in building a strong and healthy body.", "luganda": "Enva endiirwa ziyamba mu kuzimba omubiri ne guba mulamu bulungi."}
+{"id": "salt-22166", "english": "She planted cassava on two acres.", "luganda": "Yasimba muwogo ku yiikka bbiri."}
+{"id": "salt-22189", "english": "Some of the workers live on the farm.", "luganda": "Abamu ku bakozi babeera ku faamu."}
+{"id": "salt-22191", "english": "I bought a goat at three hundred thousand Ugandan shillings.", "luganda": "Embuzi nnagigula emitwalo amakumi asata mu za Uganda."}
+{"id": "salt-22192", "english": "The herd of cattle lives next to the goats.", "luganda": "Ente ziri kumpi n'embuzi."}
+{"id": "salt-22202", "english": "Some people stole our cow in the night.", "luganda": "Waliwo abantu ababbye ente yaffe ekiro."}
+{"id": "salt-22203", "english": "Only half of the cattle survived the disease.", "luganda": "Kimu kya kubiri eky'ente kyokka kye kyawonawo obulwadde."}
+{"id": "salt-22220", "english": "The cows gave us a lot of meat.", "luganda": "Ente zaatuwa ennyama nnyingi nnyo."}
+{"id": "salt-22226", "english": "We tied a rope in the cow's neck.", "luganda": "Omuguwa twagusiba mu bulago bw'ente."}
+{"id": "salt-22230", "english": "He uses machines on his farm.", "luganda": "Akozesa byuuma ku faamu ye."}
+{"id": "salt-22233", "english": "The farm is enclosed by the fence.", "luganda": "Faamu yeetoolooddwa ekikkomera."}
+{"id": "salt-22235", "english": "The cattle were returned to the farm after grazing.", "luganda": "Ente zaakomezeddwawo mu faamu oluvannyuma lw'okuzirunda."}
+{"id": "salt-22275", "english": "We sell most of the food crops from our garden.", "luganda": "Tutunda ebirime ebisinga obungi okuva mu nnimiro yaffe."}
+{"id": "salt-22333", "english": "I started up a piggery project last year.", "luganda": "Omwaka oguwedde nnatandika pulojeekiti ey'okulunda embizzi."}
+{"id": "salt-22334", "english": "Some cows have long horns while others have short ones.", "luganda": "Ente ezimu zirina amayembe amawanvu ate endala zirina mmampi."}
+{"id": "salt-22336", "english": "Pigs do not have horns.", "luganda": "Embizzi tezirina mayembe."}
+{"id": "salt-22341", "english": "Cows, goats and sheep are examples of domestic animals with horns.", "luganda": "Ente, embuzi n'endiga bye bimu ku bisolo ebirina amayembe."}
+{"id": "salt-22343", "english": "People say that pigs are dirty animals.", "luganda": "Abantu bagamba nti embizzi bisolo bikyaafu."}
+{"id": "salt-22345", "english": "There are various breeds of pigs in Uganda.", "luganda": "Mu Uganda mulimu ebikka by'embizzi ebitali bimu."}
+{"id": "salt-22347", "english": "Pigs are commonly reared for commercial purposes.", "luganda": "Embizzi zitera kulundibwa okusobola okufunamu ssente."}
+{"id": "salt-22351", "english": "The pig uses the snout to search for food.", "luganda": "Embizzi ekozesa ennyindo zaayo okunoonya emmere."}
+{"id": "salt-22360", "english": "He wants to use machines to help him plough the garden.", "luganda": "Ayagala kukozesa byuma okulima mu nnimiro ye."}
+{"id": "salt-22367", "english": "The squirrels, birds and caterpillars are some of the pests that attack crops.", "luganda": "Obukolwa, ebinnyonyi n'ebisaanyi bye bimu ku bintu ebirumba ebirime byaffe."}
+{"id": "salt-22372", "english": "There are many insects in the soil.", "luganda": "Mu ttaka mulimu ebiwuka bingi."}
+{"id": "salt-22523", "english": "The maize was eaten by the locusts.", "luganda": "Kasooli yaliibwa enzige."}
+{"id": "salt-22535", "english": "Several farmers will be affected by the drop in maize prices.", "luganda": "Abalimi abawerako bajja kukosebwa okugwa kw'ebbeeyi ya kasooli."}
+{"id": "salt-22536", "english": "This weather is not favorable for planting beans.", "luganda": "Embeera y'obudde eno si nnungi kusimbiramu bijanjaalo."}
+{"id": "salt-22750", "english": "I am going to check on the chicken in the oven.", "luganda": "Ngenda kukebera ku nkoko eri mu oveni."}
+{"id": "salt-22829", "english": "The goat has given birth to three kids.", "luganda": "Embuzi ezadde obwana busatu."}
+{"id": "salt-22863", "english": "I have taken long without taking mango juice.", "luganda": "Ntutte ebbanga nga sinwa mucuuzi gwa miyembe."}
+{"id": "salt-22874", "english": "The chairperson of the company will address the farmers on the best farming practices.", "luganda": "Ssentebe wa kampuni ajja kwogerako eri abalimi ku nnima ennungi."}
+{"id": "salt-22979", "english": "The doctors advise people to include vegetables on every meal.", "luganda": "Abasawo bakubiriza abantu okugattako enva endiirwa ku buli mmere."}
+{"id": "salt-22981", "english": "My young sister is afraid of investing in the farming business.", "luganda": "Muganda wange omuto atya okussa ssente mu bizineesi y'okulima."}
+{"id": "salt-23056", "english": "There are many successful young farmers these days.", "luganda": "Waliwo abalimi abato bangi abafunye mu kulima."}
+{"id": "salt-23061", "english": "Cotton is one of the major cash crops in Uganda.", "luganda": "Pamba kye kimu ku birime Uganda by'esinga okufunamu ssente."}
+{"id": "salt-23069", "english": "We will harvest beans from our farm next month.", "luganda": "Omwezi ogujja, tujja kukungula ebijanjaalo okuva mu nnimiro yaffe."}
+{"id": "salt-23074", "english": "I used banana leaves to prepare lunch.", "luganda": "Nnakozesezza ndagala okuteekateeka eky'emisana."}
+{"id": "salt-23076", "english": "I boiled rice for thirty minutes.", "luganda": "Omuceere nnagufumbidde eddakiika asatu."}
+{"id": "salt-23250", "english": "Good road networks promote the growth of agriculture.", "luganda": "Enguudo ennungi zireetawo enkulaakulana mu by'obulimi."}
+{"id": "salt-23333", "english": "We were given seven cows on our wedding day.", "luganda": "Twaweebwa ente musanvu ku lunaku lwaffe olw'embaga."}
+{"id": "salt-23384", "english": "Let us go and spray the tomatoes with pesticides.", "luganda": "Ka tugende tufuuyire ennyaanya eddagala."}
+{"id": "salt-23417", "english": "We had rice and fish for supper.", "luganda": "Eky'eggulo twalidde muceere na byennyanja."}
+{"id": "salt-23469", "english": "That man was arrested for stealing a chicken.", "luganda": "Omusajja oyo bamukutte lwa kubba nkoko."}
+{"id": "salt-23654", "english": "Some farmers export their farm produce to countries like Kenya.", "luganda": "Abalimi abamu batwala ebirime byabwe mu nsi nga Kenya."}
+{"id": "salt-23655", "english": "Animal waste can be used as manure in the garden.", "luganda": "Obusa bw'ebisolo busobola okukozesebwa ng'ebigimusa mu nnimiro."}
+{"id": "salt-23657", "english": "Pesticides help us control the spread of pests in the garden.", "luganda": "Eddagala ly'okufuuyira ebiwuka lituyamba mu kutangira okusaasaana kw'ebiwuka mu nnimiro."}
+{"id": "salt-23660", "english": "The government gave out seeds to farmers.", "luganda": "Gavumenti yawa abalimi ensigo."}
+{"id": "salt-23663", "english": "Farmers have profited from commercial farming.", "luganda": "Abalimi baganyuddwa mu kulima eby'okutunda."}
+{"id": "salt-23665", "english": "The government came up with programs promoting agriculture in Uganda.", "luganda": "Gavumenti yavaayo n'enteekateeka z'okutumbula eby'obulimi n'obulunzi mu Uganda."}
+{"id": "salt-23672", "english": "We can control pests in the garden by using pesticides.", "luganda": "Tusobola okutangira ebiwuka mu nnimiro nga tukozesa eddagala erifuuyira ebiwuka."}
+{"id": "salt-23673", "english": "Caterpillars attack crops like tomatoes and leafy vegetables.", "luganda": "Ebisaanyi birumba ebirime gamba nga ennyanya n'enva endiirwa eziba n'ebikoola ebigazi."}
+{"id": "salt-23675", "english": "After harvesting coffee, it is put in the sun to dry.", "luganda": "Oluvannyuma lw'okukungula emmwanyi, zaanikibwa mu musana zikale."}
+{"id": "salt-23676", "english": "Poultry business can be carried out on a small piece of land.", "luganda": "Omulimu gw'okulunda enkoko gusobola okukolebwa mu kifo ekitono."}
+{"id": "salt-23685", "english": "Some farmers are dissatisfied with the quality of seeds distributed by the government.", "luganda": "Abalimi abamu si bamativu n'omutindo gw'ensigo gavumenti z'egaba."}
+{"id": "salt-23686", "english": "Planting quality seeds boosts farm yields.", "luganda": "Okusiga ensigo ennungi kiviirako ebirime okubala."}
+{"id": "salt-23687", "english": "We used to eat beans every day at school.", "luganda": "Twalyanga bijjajaalo buli lunaku ku ssomero."}
+{"id": "salt-23707", "english": "Agricultural products have a ready market in Uganda.", "luganda": "Ebintu ebiva mu bulimi n'obulunzi birina akatale mu Uganda."}
+{"id": "salt-23721", "english": "I wash my vegetable salads with warm water.", "luganda": "Enva zange endiirwa ez'okukolamu saladi nzozza n'amazzi agabuguma."}
+{"id": "salt-23970", "english": "He bought more land to expand his farming activities.", "luganda": "Yagula ettaka eddala okusobola okugaziya ku mirimu gye egy'okulima n'okulunda."}
+{"id": "salt-24180", "english": "Projects like poultry and piggery are a source of income to many.", "luganda": "Pulojeekiti ng'ey'okulunda enkoko n'embizzi bye bimu ku bintu abamu mwe baggya ennyingiza."}
+{"id": "salt-24184", "english": "The government gave posho and beans to people during the first lockdown in two thousand twenty.", "luganda": "Gavumenti yawa abantu akawunga n'ebijjanjaalo mu kiseera ky'omuggalo ogwasooka mu nkumi bbiri abiri."}
+{"id": "salt-24435", "english": "Pesticides are chemicals used to prevent pests from attacking crops.", "luganda": "Eddagala eritta ebiwuka likozesebwa mu kutangira ebiwuka obutalumba birime."}
+{"id": "salt-24436", "english": "My uncle planted maize on four acres of land.", "luganda": "Kojja wange yasimba kasooli ku yiika bbiri ez'ettaka."}
+{"id": "salt-24442", "english": "His maize plantation was destroyed by pests.", "luganda": "Ebirime bye ebya kasooli byasaanyizibwawo ebiwuka."}
+{"id": "salt-24460", "english": "He hired some people to help him harvest his maize.", "luganda": "Alina abantu be yapangisa okumuyamba okukungula kasooli we."}
+{"id": "salt-24519", "english": "Commercial farmers should adapt to modern ways of farming.", "luganda": "Abo abalima eby'okutunda balina okugoberera enkola eri ku mulembe."}
+{"id": "salt-24520", "english": "Agriculture is the major source of livelihood in Uganda.", "luganda": "Obulimi n'obulunzi bye bisinga okuyimirizzaawo abantu mu Uganda."}
+{"id": "salt-24521", "english": "Uganda exports its agricultural produce to countries like South Sudan.", "luganda": "Uganda etwala ebirime byaayo mu nsi gamba nga South Sudan."}
+{"id": "salt-24523", "english": "National statistics show that seventy percent of Ugandans practice agriculture.", "luganda": "Ebiwandiiko by'eggwanga biraga nti Bannayuganda ebitundu nsaanvu ku buli kikumi bali mu bya bulimi."}
+{"id": "salt-24749", "english": "She enjoys eating irish potatoes.", "luganda": "Awomerwa okulya obumonde obuzungu."}
+{"id": "salt-24962", "english": "The government of Uganda should do more to promote the agricultural sector.", "luganda": "Gavumenti ya Uganda erina okukola ekisingawo okutumbula ekitongole ky'eby'obulimi n'obulunzi."}
+{"id": "salt-24980", "english": "The farmer's crops were destroyed by the monkeys.", "luganda": "Enkima zaayonoona ebirime by'abalimi."}
+{"id": "salt-24986", "english": "Many people in Karamoja depend on cattle keeping as a source of livelihood.", "luganda": "Abantu abasinga obungi mu Karamoja beesigamye ku bulunzi bw'ente ng'ekintu mwe bajja ssente ezibayimirizaawo."}
+{"id": "salt-24990", "english": "The heavy rains destroyed his maize plantation.", "luganda": "Enkuba ebadde efuddemba yatta kasooli we."}
+{"id": "salt-24992", "english": "Kenya banned sugarcane imports from Uganda.", "luganda": "Kenya yawera ebikajjo ebiva mu Uganda."}

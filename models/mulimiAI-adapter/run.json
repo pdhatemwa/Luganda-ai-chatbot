@@ -1,0 +1,32 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "base_revision": "local-dd924a11b4c220f3",
+  "training_summary": {
+    "base_dev_loss": 5.54596471786499,
+    "best_trained_dev_loss": 2.1343495845794678,
+    "selected_dev_loss": 2.1343495845794678,
+    "trained_adapter_selected": true,
+    "optimizer_steps": 25250,
+    "epochs_completed": 4.223290821660046,
+    "stopped_before_epoch_limit": true,
+    "test_split": "not accessed"
+  },
+  "settings": {
+    "epochs": 10,
+    "min_epochs": 1,
+    "accumulation": 4,
+    "learning_rate": 0.0001,
+    "max_length": 512,
+    "eval_every": 250,
+    "patience": 3,
+    "min_delta": 0.005,
+    "warmup_steps": 100,
+    "device": "cpu",
+    "threads": 4,
+    "seed": 574,
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "direction": "eng-lug",
+    "train_sha256": "bb02f88a4671422ad2ccfa0b70b7b37d6236d91b99b087296934c4027119cc50",
+    "dev_sha256": "6dbfc670743f9bca3bdf0b841f2cfb5e956473f177ac27c004cd7d682631df3a"
+  }
+}

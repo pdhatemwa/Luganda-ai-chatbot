@@ -1,23 +1,27 @@
-# School project: Luganda language adaptation, then a farming assistant
+# mulimiAI: Luganda agricultural chatbot school demonstration
 
-## Required order of work
+## Current deliverable
 
-**Phase 1 is the current objective:** use the supplied SALT English–Luganda
-sentence pairs to improve prediction of the next Luganda token during translation.
-Evaluate on held-out examples and assess whether generated Luganda preserves
-meaning and is natural and grammatically correct. Measure token accuracy
-separately if claiming a percentage of correct predictions; cross-entropy loss
-does not provide that percentage.
+The completed Qwen/SALT training experiment now powers a simple local chat UI,
+**mulimiAI**. The user explicitly authorized proceeding with a classroom demo
+without requiring a language-accuracy threshold. The purpose is to demonstrate
+understanding and implementation of the fine-tuning workflow and allow the
+lecturer to try the model. This does not establish fluent Luganda or verified
+agricultural advice.
 
-The active full SALT training job is Qwen (`train_salt.py`,
-`outputs/salt-luganda-full`), and the user has chosen to keep it running. NLLB's
-separate translation pipeline has completed only short smoke tests. These models
-have independent parameters. Do not treat training either one as training the
-other, or switch the active model without an explicit decision.
+The full run completed at epoch 4.2232908, after 25,250 updates, using early
+stopping. Selected checkpoint 24500 has development loss 2.1343496, compared
+with the base's 5.5459647. The adapter's weights changed while the base stayed
+frozen. NLLB remains a separate smoke-tested translation pipeline.
 
-**Phase 2 comes later:** specialize for coffee-farming assistance in Masaka only
-after adequate Luganda language competence has been demonstrated. The following
-sections describe that intended eventual assistant, not the current training data.
+The chat application uses the selected adapter and a train-only lookup over
+775 SALT agricultural statements. These are reference sentence pairs supplied
+at inference time, not newly invented questions/answers or a second training
+experiment. The test dataset is not used by the UI. See
+[mulimiAI demo instructions](mulimiAI-demo.md) for implementation and setup.
+
+The sections below describe the intended future validated assistant. They are
+not claims that the classroom demo has already achieved those capabilities.
 
 ## Problem and intended users
 

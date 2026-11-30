@@ -28,6 +28,8 @@ checkpoints/
 outputs/
 *.gguf
 *.safetensors
+!models/mulimiAI-adapter/adapter_model.safetensors
+models/qwen-base/
 *.pt
 *.pth
 *.bin

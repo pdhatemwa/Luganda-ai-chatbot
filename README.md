@@ -10,32 +10,49 @@ tags:
 library_name: transformers
 ---
 
-# Luganda Language Learning — School Project
+# mulimiAI — Luganda agricultural chatbot school demo
 
-This repository is exclusively the school project described in
-[the mini-project brief](<Mini Project 2026.pdf>).
+A simple local chat application using our completed SALT-fine-tuned Qwen model.
+The school deliverable demonstrates preparing data, updating LoRA weights,
+monitoring held-out loss, stopping on a plateau and running the selected model
+through a usable interface. It is an experimental demo; accuracy is not a gate
+to demonstrating the completed workflow.
 
-**Phase 1 (current):** adapt a model using the supplied SALT English–Luganda
-translation pairs. The learning objective is to predict the correct next Luganda
-token from the English sentence and preceding target tokens. Demonstrate progress
-using held-out loss, measured token accuracy when available, translation metrics,
-and fluent-speaker review. Lower loss is not a percentage of correct predictions.
+```bash
+source .venv/bin/activate
+python mulimi.py
+```
 
-**Phase 2 (later):** narrow the language-capable model to a coffee-farming
-assistant for Masaka, after adequate Luganda competence has been demonstrated.
-Agricultural training requires reviewed content; it is not the current run.
+Open **http://localhost:8765** on the computer running the server. Type in English
+or Luganda, choose a sample topic, or start a new conversation. The model is asked
+to answer briefly in Luganda. It runs locally without an external AI API.
 
-The current long-running SALT job trains **Qwen**, using `train_salt.py` and
-`outputs/salt-luganda-full`. The user has chosen to keep this run active. NLLB
-is a separate translation implementation with completed smoke tests; it does
-not automatically teach or update Qwen.
+The app loads Qwen2.5-1.5B-Instruct plus the selected LoRA adapter and retrieves
+relevant agricultural statements from the SALT training split as prompt context.
+Expandable reference snippets remain separate from the actual model response.
+This is not an additional agricultural Q&A fine-tuning run.
 
-- [Project scope and academic deliverables](docs/project-concept.md)
-- [Current Qwen SALT training and recovery](docs/salt-training.md)
-- [Separate NLLB training and evaluation](docs/nllb-training.md)
+**Training completed:** 4.223 epochs, 25,250 optimizer updates, best development
+loss 2.13435 (initially 5.54596), selected checkpoint 24500. Loss is not accuracy.
+The test set remains excluded from training, checkpoint selection and retrieval.
+The original weights, checkpoints, datasets and school documents are preserved.
 
-The model card below documents the downloaded Qwen base. Its general capability
-claims are not evaluation results for this school project's fine-tuned adapter.
+- [Demo setup, submission instructions and limitations](docs/mulimiAI-demo.md)
+- [Final training graph](docs/images/training-loss.png)
+- [Packaged selected LoRA adapter](models/mulimiAI-adapter/README.md)
+- [SALT reference data and attribution](data/README.md)
+- [Project concept](docs/project-concept.md)
+- [Training and recovery workflow](docs/salt-training.md)
+- [Separate NLLB pipeline](docs/nllb-training.md)
+
+The repository includes the small adapter and 775 training-derived agricultural
+reference statements. The large base model stays outside Git. See setup
+instructions before running a cloned submission. No further training is needed
+to start the demo. Replies may be incorrect or incomplete; validated practical
+coffee-farming assistance in Masaka remains future research.
+
+The model card below documents the downloaded base, not measured capabilities
+of this school's adapter or its agricultural chatbot.
 
 # Qwen2.5-1.5B-Instruct — downloaded base model card
 
