@@ -21,7 +21,7 @@ async function status() {
     const data = await response.json();
     state.ready = data.state === 'ready';
     if (data.state === 'error') { setNotice(data.error || 'Could not load the model.', true); }
-    else if (!state.busy) { setNotice(state.ready ? 'Ready when you are.' : 'Loading the local model. This can take a minute…'); }
+    else if (!state.busy) { setNotice(state.ready ? '' : 'Loading the local model. This can take a minute…'); }
     $('model-details').textContent = `${data.model}. ${data.reference_count} SALT training statements available.${data.epochs ? ` Training completed: ${data.epochs.toFixed(3)} epochs. Development loss: ${data.validation_loss.toFixed(3)}.` : ''}`;
     controls();
     if (data.state === 'loading') setTimeout(status, 2500);
@@ -42,7 +42,7 @@ $('chat-form').addEventListener('submit', async event => {
     pending.bubble.textContent = data.answer;
     state.history.push({role:'user',content}, {role:'assistant',content:data.answer}); state.history = state.history.slice(-6);
     const meta = document.createElement('div'); meta.className = 'response-meta'; meta.textContent = `Generated locally · ${data.seconds}s${data.truncated ? ' · Response length limit reached' : ''}`; pending.box.append(meta);
-    setNotice('Ready for your next question.');
+    setNotice('');
   } catch (error) { pending.box.classList.add('error'); pending.bubble.textContent = error.message; setNotice('Please try again or start a new conversation.', true); }
   finally { clearInterval(timer); state.busy = false; controls(); question.focus(); scroll(); }
 });
