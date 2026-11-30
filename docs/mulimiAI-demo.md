@@ -31,7 +31,7 @@ use this Mac for the demonstration; the link is not a public hosted service.
 4. The model receives the references, a short conversation history and the
    current question, with an instruction to answer briefly in Luganda.
 5. `torch.inference_mode()` produces a real answer. The UI shows the actual
-   generated text, generation time and separately expandable reference snippets.
+   generated text and generation time. Reference retrieval stays behind the scenes.
 
 This is retrieval-assisted inference with a translation-fine-tuned model. The
 agricultural snippets were not used for a second Q&A fine-tuning run. The app does

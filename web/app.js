@@ -42,11 +42,6 @@ $('chat-form').addEventListener('submit', async event => {
     pending.bubble.textContent = data.answer;
     state.history.push({role:'user',content}, {role:'assistant',content:data.answer}); state.history = state.history.slice(-6);
     const meta = document.createElement('div'); meta.className = 'response-meta'; meta.textContent = `Generated locally · ${data.seconds}s${data.truncated ? ' · Response length limit reached' : ''}`; pending.box.append(meta);
-    if (data.references?.length) {
-      const details = document.createElement('details'), summary = document.createElement('summary'); summary.textContent = `SALT reference snippets (${data.references.length})`; details.append(summary);
-      for (const ref of data.references) { const block = document.createElement('div'); block.className = 'reference'; const id = document.createElement('strong'); id.textContent = ref.id; const en = document.createElement('p'); en.textContent = ref.english; const lug = document.createElement('p'); lug.textContent = ref.luganda; block.append(id,en,lug); details.append(block); }
-      pending.box.append(details);
-    }
     setNotice('Ready for your next question.');
   } catch (error) { pending.box.classList.add('error'); pending.bubble.textContent = error.message; setNotice('Please try again or start a new conversation.', true); }
   finally { clearInterval(timer); state.busy = false; controls(); question.focus(); scroll(); }

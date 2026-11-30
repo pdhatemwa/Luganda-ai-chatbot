@@ -29,7 +29,7 @@ to answer briefly in Luganda. It runs locally without an external AI API.
 
 The app loads Qwen2.5-1.5B-Instruct plus the selected LoRA adapter and retrieves
 relevant agricultural statements from the SALT training split as prompt context.
-Expandable reference snippets remain separate from the actual model response.
+SALT references are supplied internally as prompt context without adding reference dropdowns to the chat.
 This is not an additional agricultural Q&A fine-tuning run.
 
 **Training completed:** 4.223 epochs, 25,250 optimizer updates, best development
