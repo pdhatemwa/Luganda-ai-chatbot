@@ -41,7 +41,6 @@ $('chat-form').addEventListener('submit', async event => {
     const data = await response.json(); if (!response.ok) throw Error(data.error || 'The model could not answer.');
     pending.bubble.textContent = data.answer;
     state.history.push({role:'user',content}, {role:'assistant',content:data.answer}); state.history = state.history.slice(-6);
-    const meta = document.createElement('div'); meta.className = 'response-meta'; meta.textContent = `Generated locally · ${data.seconds}s${data.truncated ? ' · Response length limit reached' : ''}`; pending.box.append(meta);
     setNotice('');
   } catch (error) { pending.box.classList.add('error'); pending.bubble.textContent = error.message; setNotice('Please try again or start a new conversation.', true); }
   finally { clearInterval(timer); state.busy = false; controls(); question.focus(); scroll(); }
