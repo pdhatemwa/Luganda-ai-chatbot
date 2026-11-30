@@ -1,0 +1,2 @@
+# The relay and worker use only the Python standard library.
+# Never install the model training requirements on Render's free service.
